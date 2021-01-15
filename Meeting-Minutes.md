@@ -1,13 +1,3 @@
-### Dec 19 2020
-* Introductions
-* Agree on development using the Unity Engine
-* Went over Project Proposal
-* Started Idea Brainstormming
-
-
-***
-
-
 ### Jan 13 2021
 * Talked about game design
 
@@ -30,3 +20,14 @@
   * [Octopath Traveller](https://store.steampowered.com/app/921570/OCTOPATH_TRAVELER/) - 2d sprites on a 3d world - dynamic lighting and effects
 
 ![](https://media.discordapp.net/attachments/789961804016386121/799033273221120031/octopath_traveler_prequel_mobile.png)
+
+***
+
+### Dec 19 2020
+* Introductions
+* Agree on development using the Unity Engine
+* Went over Project Proposal
+* Started Idea Brainstormming
+
+
+***
