@@ -19,14 +19,14 @@
       * 3d map will be spilt by a grid overlay in which player can move on
 
 * Inspirations
-  * Fire Emblem - Grid based combat on a 3d World
+  * [Fire Emblem](https://gamesites.nintendo.com.au/fire-emblem-awakening/fire-emblem-awakening/gameplay-battles-coop.html) - Grid based combat on a 3d World
 
  ![](https://media.discordapp.net/attachments/789961804016386121/799031514293075998/gameplay-img5.png)
 
-  * Slay the Spire - Card based combat
+  * [Slay the Spire](https://store.steampowered.com/app/646570/Slay_the_Spire/) - Card based combat
 
 ![](https://cdn.geekwire.com/wp-content/uploads/2018/02/SlayTheSpire-2018-01-26-15-03-54-16-630x354.jpg)
 
-  * Octopath Traveller - 2d sprites on a 3d world - dynamic lighting and effects
+  * [Octopath Traveller](https://store.steampowered.com/app/921570/OCTOPATH_TRAVELER/) - 2d sprites on a 3d world - dynamic lighting and effects
 
 ![](https://media.discordapp.net/attachments/789961804016386121/799033273221120031/octopath_traveler_prequel_mobile.png)
