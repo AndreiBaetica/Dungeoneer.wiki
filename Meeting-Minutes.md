@@ -25,7 +25,7 @@
 
   * Slay the Spire - Card based combat
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.geekwire.com%2F2018%2Fpreview-slay-spire-painful-mashup-genres-thats-not-bad-thing%2F&psig=AOvVaw1Rvebbnxv_Z-R5EouPv5b5&ust=1610819778155000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiG1rfBnu4CFQAAAAAdAAAAABA0)
+![](https://cdn.geekwire.com/wp-content/uploads/2018/02/SlayTheSpire-2018-01-26-15-03-54-16-630x354.jpg)
 
   * Octopath Traveller - 2d sprites on a 3d world - dynamic lighting and effects
 
