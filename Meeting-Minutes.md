@@ -18,6 +18,7 @@
       * 3d map will be spilt by a grid overlay in which player can move on
 
 * Inspirations
+
 [Fire Emblem](https://gamesites.nintendo.com.au/fire-emblem-awakening/fire-emblem-awakening/gameplay-battles-coop.html) - Grid based combat on a 3d World
 
  ![](https://media.discordapp.net/attachments/789961804016386121/799031514293075998/gameplay-img5.png)
