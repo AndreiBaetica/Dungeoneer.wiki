@@ -27,3 +27,16 @@ We will follow the best practices on how to architect code as the project scales
 
 https://unity.com/how-to/how-architect-code-your-project-scales
 
+## Anticipated Risks
+* Feature/Scope Creep
+* Unfamiliarity with the Software/Engine
+
+## Legal and Social Issues
+* All art will need to be created by the team to avoid using Copywrited material
+
+## Initial plans for first release, tool setup, etc.
+* Release on the Steam platform/marketplace
+* Game fully playable
+* * 5 Levels and a Boss Battle MVP
+* Unity Engine and Github
+
