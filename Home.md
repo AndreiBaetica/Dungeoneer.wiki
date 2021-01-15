@@ -1,3 +1,5 @@
 Welcome to the Dungeoneer wiki!
 
-[Project Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
+[Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
+
+[Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
