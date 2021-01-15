@@ -7,8 +7,11 @@ dungeon.
 
 ## Team
 Andrei Baetica
+
 Ross Baumgartner
+
 Carlos Hernandez
+
 Sébastien Gorman
 
 ## Objectives
