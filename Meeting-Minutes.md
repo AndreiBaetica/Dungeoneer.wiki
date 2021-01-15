@@ -1,5 +1,14 @@
 ### Jan 13 2021
 * Talked about game design
+  * Player progresses through each level/floor
+  * Difficulty Increases each level/floor
+  * Player needs to fight a boss either (ideas)
+    * At the end of each floor
+    * Every 5th floor
+    * Random Bosses
+  * Player will always start the run off with base stats
+     * Player gets stronger as they complete floors, reset when game over
+  * Player will unlock new cards as they complete runs
 
 * Discussion on 2D vs 3D
   * Grid based and turn based combat
