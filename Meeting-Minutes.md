@@ -5,6 +5,8 @@
 * created Issues to work on
 * distributed tasks to work on
 
+***
+
 ### Jan 19 2021
 * Discussed Initial goals
   * Base grid system to be started and worked on this week
@@ -12,6 +14,8 @@
 * UI Design talk, drafts
 ![](https://media.discordapp.net/attachments/789961804016386121/801222693563138078/unknown.png?width=1199&height=676)
 ![](https://media.discordapp.net/attachments/789961804016386121/801231035143946250/image_1.png?width=1118&height=676)
+
+***
 
 ### Jan 13 2021
 * Talked about game design
