@@ -39,8 +39,10 @@ We will follow the best practices on how to architect code as the project scales
 https://unity.com/how-to/how-architect-code-your-project-scales
 
 ## Anticipated Risks
-* Feature/Scope Creep
 * Unfamiliarity with the Software/Engine
+* Compatibility across different platforms (Windows vs Mac)
+* Testing across different platforms
+* Tesing across varying hardware setups, monitor resolutions
 
 ## Legal and Social Issues
 * All art will need to be created by the team to avoid using Copywrited material
