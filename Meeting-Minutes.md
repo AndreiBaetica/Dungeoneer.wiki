@@ -1,3 +1,10 @@
+### Jan 20 2021
+* Successful import of the project to our computers
+* Sorted out initial git issues
+* tested initial movement system 
+* created Issues to work on
+* distributed tasks to work on
+
 ### Jan 19 2021
 * Discussed Initial goals
   * Base grid system to be started and worked on this week
