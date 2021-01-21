@@ -1,6 +1,6 @@
 # Welcome to the Dungeoneer wiki!
 
-Dungeoneer is a rogue-like turn-based dungeon crawler that challenges the player to reach
+Dungeoneer is a 2D rogue-like turn-based dungeon crawler that challenges the player to reach
 deeper and deeper floors. The game is set on a 2D grid board and the player uses a
 predetermined deck of cards to cast abilities and defeat monsters to travel through the
 dungeon.
@@ -15,7 +15,15 @@ Carlos Hernandez
 Sébastien Gorman
 
 ## Objectives
-Create a fully playable game and publish to a marketplace
+Create a fully playable single player game and publish to a marketplace
+
+Target Windows and MacOS Platforms with stretch goal of mobile
+
+Game features
+* Progression through increasingly difficult levels
+* At least 5 different enemy types, 2 different bosses for boss battles
+* Turn based combat in which every entity takes their turn at the same time, when the player takes action
+
 
 ## Expected/anticipated architecture
 We will develop in Unity and use best practices for programming in such an enviroment
@@ -42,4 +50,6 @@ https://unity.com/how-to/how-architect-code-your-project-scales
 * Game fully playable
 * * 5 Levels and a Boss Battle MVP
 * Unity Engine and Github
+* Using Slack for Communication and Organization of information and ideas'
+* Using Discord for live meetings
 
