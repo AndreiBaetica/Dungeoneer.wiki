@@ -1,9 +1,20 @@
+### Jan 21 2021
+* Created Kanban boards
+* Assigned Issues
+* Discussed movement system/look system
+* found task for Carlos
+
+***
+
 ### Jan 20 2021
 * Successful import of the project to our computers
 * Sorted out initial git issues
 * tested initial movement system 
 * created Issues to work on
 * distributed tasks to work on
+
+Screenshot of initial build
+![](https://media.discordapp.net/attachments/801615495794262056/801975237939691570/unknown.png)
 
 ***
 
