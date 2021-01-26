@@ -40,6 +40,8 @@ We will follow the best practices on how to architect code as the project scales
 
 https://unity.com/how-to/how-architect-code-your-project-scales
 
+![](https://unity.com/sites/default/files/styles/810_scale_width/public/2020-02/software-architecture.jpg?itok=ckkCKPf5)
+
 ## Anticipated Risks
 * Unfamiliarity with the Software/Engine
 * Compatibility across different platforms (Windows vs Mac)
