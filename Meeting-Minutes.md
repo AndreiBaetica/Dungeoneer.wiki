@@ -1,3 +1,9 @@
+### Jan 26 2021
+* Hammered out inital requirements
+* Addressed ticket created by TA
+
+***
+
 ### Jan 21 2021
 * Created Kanban boards
 * Assigned Issues
