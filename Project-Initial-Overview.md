@@ -36,11 +36,12 @@ A Few Key principles:
 * The custom logic for one “thing” = one MonoBehavior
 * An application = a scene containing the interlinked Prefabs
 
+![](https://unity.com/sites/default/files/styles/810_scale_width/public/2020-02/software-architecture.jpg?itok=ckkCKPf5)
+![](https://unity.com/sites/default/files/styles/810_scale_width/public/2020-02/splitting-up-large-monobehaviors.jpg?itok=hyLUOmUj)
+
 We will follow the best practices on how to architect code as the project scales by Unity Developer Mikael Kalms
 
 https://unity.com/how-to/how-architect-code-your-project-scales
-
-![](https://unity.com/sites/default/files/styles/810_scale_width/public/2020-02/software-architecture.jpg?itok=ckkCKPf5)
 
 ## Anticipated Risks
 * Unfamiliarity with the Software/Engine
