@@ -1,3 +1,5 @@
+
+***
 # Welcome to the Dungeoneer wiki!
 
 Dungeoneer is a 2D rogue-like turn-based dungeon crawler that challenges the player to reach
@@ -55,3 +57,5 @@ https://unity.com/how-to/how-architect-code-your-project-scales
 * Using Slack for Communication and Organization of information and ideas'
 * Using Discord for live meetings
 
+
+***
