@@ -44,13 +44,17 @@ We will follow the best practices on how to architect code as the project scales
 https://unity.com/how-to/how-architect-code-your-project-scales
 
 ## Anticipated Risks
-* Unfamiliarity with the Software/Engine
-* Compatibility across different platforms (Windows vs Mac)
-* Testing across different platforms
-* Tesing across varying hardware setups, monitor resolutions
+* Unfamiliarity with the Software/Engine. This will be resolved with independent learning time.
+* Compatibility across different platforms (Windows vs Mac). We aim to use unity's native multiplatform support. The main issue is that none of us have mac machines, and cannot test compatibility. We could mitigate this by asking acquaintances with macs to test the game and provide feedback.
+* Tesing across varying hardware setups, monitor resolutions. We all have different hardware setups, so we can test several configurations that way. For weaker systems, we could test on VMs.
+
+
+## Stakeholders
+Our main stakeholder will be the open market, but this will only be possible in the late stages of the project once the game is very close to complete (if it is released too early, players will not be able to enjoy it very much and its reputation will suffer). Until then, we aim to recruit acquaintances for feedback.
+
 
 ## Legal and Social Issues
-* All art will need to be created by the team to avoid using Copywrited material
+* All art will need to be created by the team, or acquired lawfully to avoid using Copywrited material.
 
 ## Initial plans for first release, tool setup, etc.
 * Release on the Steam platform/marketplace
