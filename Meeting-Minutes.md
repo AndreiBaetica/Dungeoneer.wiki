@@ -1,10 +1,10 @@
-### Jan 26 2021
+### Jan 26 2021 Sebastien, Ross, Andrei, Carlos
 * Hammered out inital requirements
 * Addressed ticket created by TA
 
 ***
 
-### Jan 21 2021
+### Jan 21 2021 Sebastien, Ross, Andrei, Carlos
 * Created Kanban boards
 * Assigned Issues
 * Discussed movement system/look system
@@ -12,7 +12,7 @@
 
 ***
 
-### Jan 20 2021
+### Jan 20 2021 Sebastien, Ross, Andrei
 * Successful import of the project to our computers
 * Sorted out initial git issues
 * tested initial movement system 
@@ -24,7 +24,7 @@ Screenshot of initial build
 
 ***
 
-### Jan 19 2021
+### Jan 19 2021 Sebastien, Ross, Andrei, Carlos
 * Discussed Initial goals
   * Base grid system to be started and worked on this week
   * Initial goal of player movement, basic enemy movment on a grid system
@@ -34,7 +34,7 @@ Screenshot of initial build
 
 ***
 
-### Jan 13 2021
+### Jan 13 2021 Sebastien, Ross, Andrei
 * Talked about game design
   * Player progresses through each level/floor
   * Difficulty Increases each level/floor
@@ -46,7 +46,7 @@ Screenshot of initial build
      * Player gets stronger as they complete floors, reset when game over
   * Player will unlock new cards as they complete runs
 
-* Discussion on 2D vs 3D
+* Discussion on 2D vs 3D 
   * Grid based and turn based combat
       * 1 - turn system, enemies make a move when you do, similar to mystery dungeon style games
       * Enemies AI - will constantly have next move queued up, will react to player actions
