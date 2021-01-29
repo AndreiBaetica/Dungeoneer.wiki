@@ -70,11 +70,11 @@ Screenshot of initial build
 
 ***
 
-### Dec 19 2020
-* Introductions
-* Agree on development using the Unity Engine
-* Went over Project Proposal
-* Started Idea Brainstormming
+### Dec 19 2020 Sebastien, Ross, Andrei
+* Introductions.
+* Agree on development using the Unity Engine.
+* Went over Project Proposal.
+* Started Idea Brainstormming. Nothing set in stone yet, more TBD in next meeting.
 
 
 ***
