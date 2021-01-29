@@ -1,23 +1,24 @@
 ### Jan 26 2021 Sebastien, Ross, Andrei, Carlos
-* Hammered out inital requirements
-* Addressed ticket created by TA
+* Hammered out inital requirements.
+* Addressed ticket created by TA.
+* Fixed repository as our .gitignore was too aggressive and causing build issues.
 
 ***
 
 ### Jan 21 2021 Sebastien, Ross, Andrei, Carlos
-* Created Kanban boards
-* Assigned Issues
-* Discussed movement system/look system
-* found task for Carlos
+* Created Kanban boards.
+* Assigned Issues.
+* Discussed movement system/look system. The player's facing is taken into account. When he tries to move in a direction he is not facing, he first rotates (this does not make the timer tick), and on the second button press moves. If he is already facing the correct direction, he moves on the first button press.
+* found task for Carlos.
 
 ***
 
 ### Jan 20 2021 Sebastien, Ross, Andrei
-* Successful import of the project to our computers
-* Sorted out initial git issues
-* tested initial movement system 
-* created Issues to work on
-* distributed tasks to work on
+* Successful import of the project to our computers.
+* Sorted out initial git issues.
+* tested initial movement system. Works.
+* created Issues to work on.
+* distributed tasks to work on.
 
 Screenshot of initial build
 ![](https://media.discordapp.net/attachments/801615495794262056/801975237939691570/unknown.png)
@@ -35,23 +36,23 @@ Screenshot of initial build
 ***
 
 ### Jan 13 2021 Sebastien, Ross, Andrei
-* Talked about game design
-  * Player progresses through each level/floor
-  * Difficulty Increases each level/floor
-  * Player needs to fight a boss either (ideas)
-    * At the end of each floor
-    * Every 5th floor
-    * Random Bosses
-  * Player will always start the run off with base stats
-     * Player gets stronger as they complete floors, reset when game over
-  * Player will unlock new cards as they complete runs
+* Talked about game design.
+  * Player progresses through each level/floor.
+  * Difficulty Increases each level/floor.
+  * Player needs to fight a boss either (ideas).
+    * At the end of each floor.
+    * Every 5th floor.
+    * Random Bosses.
+  * Player will always start the run off with base stats.
+     * Player gets stronger as they complete floors, reset when game over.
+  * Player will unlock new cards as they complete runs.
 
-* Discussion on 2D vs 3D 
-  * Grid based and turn based combat
-      * 1 - turn system, enemies make a move when you do, similar to mystery dungeon style games
-      * Enemies AI - will constantly have next move queued up, will react to player actions
-  * 2d Sprites on a 3d map
-      * 3d map will be spilt by a grid overlay in which player can move on
+* Discussion on 2D vs 3D .
+  * Grid based and turn based combat.
+      * 1 - turn system, enemies make a move when you do, similar to mystery dungeon style games.
+      * Enemies AI - will constantly have next move queued up, will react to player actions.
+  * 2d Sprites on a 3d map.
+      * 3d map will be spilt by a grid overlay in which player can move on.
 
 * Inspirations
 
