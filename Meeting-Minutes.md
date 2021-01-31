@@ -1,7 +1,7 @@
 ### Jan 30 2021 Sebastien, Ross, Andrei
-*Discussed Gameplay
-*Discussed initial goal of project
-  *initial level that will teach the player the game
+* Discussed Gameplay
+* Discussed initial goal of project
+  * initial level that will teach the player the game
 >   Starting Area / Tutorial:
 >-	Movement
 >-	Attack
