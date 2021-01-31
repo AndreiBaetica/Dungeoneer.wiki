@@ -17,6 +17,8 @@
 >Dungeon: Randomly Generated levels
 >Push aside dungeon until the tutorial lobby area is done.
 
+* Added more project boards to oraganize issues into epics
+
 
 ***
 
