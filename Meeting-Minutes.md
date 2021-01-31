@@ -1,3 +1,25 @@
+### Jan 30 2021 Sebastien, Ross, Andrei
+*Discussed Gameplay
+*Discussed initial goal of project
+  *initial level that will teach the player the game
+>   Starting Area / Tutorial:
+>-	Movement
+>-	Attack
+>-	Deck
+>-	Abilities
+>-	Monsters
+>-	Drops
+>-	Inventory system
+>-	Gear system
+>-	Stats system
+>-	Simple fetching quest (to unlock key and advance to dungeons)
+>-	Ready to access the dungeon.
+>Dungeon: Randomly Generated levels
+>Push aside dungeon until the tutorial lobby area is done.
+
+
+***
+
 ### Jan 26 2021 Sebastien, Ross, Andrei, Carlos
 * Hammered out inital requirements.
 * Addressed ticket created by TA.
