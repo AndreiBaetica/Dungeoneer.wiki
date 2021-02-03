@@ -1,3 +1,31 @@
+### Jan 30 2021 Ross, Andrei, Carlos
+Weekly Standup
+
+Ross
+* Working on Sprite import ticket
+* Using unity sprite 2D package
+* Tesing out basic sprite animation
+
+Andei
+* Working on First Level Epic
+* Creating first 3D Level
+* Learning and Using 3D terrain, meshes, etc in Unity
+
+Carlos
+* Assigned AI Ticket has not been started yet
+* Will work on basic AI ticket to get some work out this week
+
+Sebastien (slack update)
+* Working on UI Ticket
+* Implementing basic UI, inclusing a health bar linked to player health
+
+General Discussion
+* Discussed using Unity Shader Graph Package for advanced lighting later in the project
+* Further discusses art direction
+* Discussed the option to switch from Kanban to Sprints
+
+***
+
 ### Jan 30 2021 Sebastien, Ross, Andrei
 * Discussed Gameplay
 * Discussed initial goal of project
