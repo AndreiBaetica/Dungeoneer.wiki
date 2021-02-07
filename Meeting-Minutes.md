@@ -10,10 +10,11 @@ Andei
 * Working on First Level Epic
 * Creating first 3D Level
 * Learning and Using 3D terrain, meshes, etc in Unity
+* Tentative estimate of one month to epic completion
 
 Carlos
 * Assigned AI Ticket has not been started yet
-* Will work on basic AI ticket to get some work out this week
+* Committed to finishing AI Ticket by end of week
 
 Sebastien (slack update)
 * Working on UI Ticket
