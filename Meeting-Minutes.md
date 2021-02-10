@@ -21,7 +21,7 @@ General
 
 ***
 
-### Jan 30 2021 Ross, Andrei, Carlos
+### Feb 3 2021 Ross, Andrei, Carlos
 Weekly Standup
 
 Ross
