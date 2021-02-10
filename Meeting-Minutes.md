@@ -1,4 +1,4 @@
-### Feb 10 2021 Ross, Sebastien, Andrei, Carlos
+### Feb 10 2021 Ross, Sebastien, Andrei, Carlos(late)
 Weekly Standup
 
 Ross
@@ -18,7 +18,7 @@ Andrei
 * Start ticket to create first level textures
 
 Carlos
-* Working on AI Ticket
+* Continuing working on AI Ticket
 * AI moves with player at the moment
 * AI needs to pathtrace to player
 
