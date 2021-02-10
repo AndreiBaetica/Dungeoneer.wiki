@@ -1,3 +1,26 @@
+### Feb 10 2021 Ross, Sebastien
+Weekly Standup
+
+Ross
+* Completed Sprite Issue
+* Created Grid System Epic/Project Board
+* Started work on grid system ticket
+
+Sebastien
+* Completed UI HP Bar issue
+* making mockup UI screen
+* Creating tickets for UI elements in UI project board
+* Will continue working through UI tickets
+
+General
+* We discussed the UI designs
+* Discussed grid system
+  * How it will impact movement
+  * How we can use it to render the minimap
+
+
+***
+
 ### Jan 30 2021 Ross, Andrei, Carlos
 Weekly Standup
 
