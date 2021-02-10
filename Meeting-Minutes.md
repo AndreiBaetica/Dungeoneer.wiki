@@ -1,4 +1,4 @@
-### Feb 10 2021 Ross, Sebastien
+### Feb 10 2021 Ross, Sebastien, Andrei, Carlos
 Weekly Standup
 
 Ross
@@ -11,6 +11,16 @@ Sebastien
 * making mockup UI screen
 * Creating tickets for UI elements in UI project board
 * Will continue working through UI tickets
+
+Andrei
+* Discussed texture rendering and style
+* Researched texture making and HDRP rendering
+* Start ticket to create first level textures
+
+Carlos
+* Working on AI Ticket
+* AI moves with player at the moment
+* AI needs to pathtrace to player
 
 General
 * We discussed the UI designs
