@@ -1,4 +1,4 @@
-### Feb 17 2021 Andrei, Ross, Sebastien
+### Feb 17 2021 Andrei, Ross, Sebastien, Carlos(late)
 Weekly Standup
 
 Andei
@@ -14,6 +14,8 @@ Seb
 * pushing back work on status effects until we have a use for them in game
 * Starting to work on inventory system
 
+Carlos
+* Will contnue working on AI ticket this sprint
 
 General Discussion 
 * Need to investigate unity movement system https://docs.unity3d.com/ScriptReference/Input.html
