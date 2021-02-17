@@ -1,3 +1,25 @@
+### Feb 17 2021 Andrei, Ross, Sebastien
+Weekly Standup
+
+Andei
+* Completed Grass, sand, dirt textures for first map
+* holding off on merging until we have a terrain to put them on
+
+Ross
+* Worked on Grid System ticket
+* ticket needs to be carried over to next sprint as there is more work to do
+
+Seb
+* Finished mana bar 
+* pushing back work on status effects until we have a use for them in game
+* Starting to work on inventory system
+
+
+General Discussion 
+* Need to investigate unity movement system https://docs.unity3d.com/ScriptReference/Input.html
+
+***
+
 ### Feb 10 2021 Ross, Sebastien, Andrei, Carlos(late)
 Weekly Standup
 
