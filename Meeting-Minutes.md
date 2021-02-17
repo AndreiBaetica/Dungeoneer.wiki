@@ -17,6 +17,8 @@ Seb
 
 General Discussion 
 * Need to investigate unity movement system https://docs.unity3d.com/ScriptReference/Input.html
+* Grid System vs ray casting 
+ * use ray casting for hitbox detection and have combat/enemies/ai on the grid system
 
 ***
 
