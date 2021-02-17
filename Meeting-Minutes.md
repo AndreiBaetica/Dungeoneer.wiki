@@ -110,7 +110,7 @@ General Discussion
 
 ***
 
-### Jan 26 2021 Sebastien, Ross, Andrei, Carlos
+### Jan 26 2021 Sebastien, Ross, Andrei, Carlos(late)
 * Hammered out inital requirements.
 * Addressed ticket created by TA.
 * Fixed repository as our .gitignore was too aggressive and causing build issues.
