@@ -7,3 +7,5 @@ Welcome to the Dungeoneer wiki!
 [Project Requirements](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Requirements)
 
 [Concept Drawings](https://github.com/AndreiBaetica/Dungeoneer/wiki/Concept-Drawings)
+
+[Architecture Drawing](https://github.com/AndreiBaetica/Dungeoneer/wiki/Architecture-Drawing)
