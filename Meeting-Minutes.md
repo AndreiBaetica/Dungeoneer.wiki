@@ -3,24 +3,27 @@ Weekly Standup
 
 Andei
 * Completed Grass, sand, dirt textures for first map
-* holding off on merging until we have a terrain to put them on
+* Holding off on merging until we have a terrain to put them on
+* Rest of sprint: Finalize terrain, and take remaining time to learn 3d modelling for next sprint
 
 Ross
 * Worked on Grid System ticket
-* ticket needs to be carried over to next sprint as there is more work to do
+* Rest of sprint: Continue working on grid system, as it turns out to be a larger ticket than anticipated
 
 Seb
 * Finished mana bar 
 * pushing back work on status effects until we have a use for them in game
-* Starting to work on inventory system
+* Rest of sprint: work on inventory system
 
 Carlos
 * Will contnue working on AI ticket this sprint
+* Rest of sprint: Complete the timer system ticket
 
 General Discussion 
 * Need to investigate unity movement system https://docs.unity3d.com/ScriptReference/Input.html
 * Grid System vs ray casting 
   * use ray casting for hitbox detection and have combat/enemies/ai on the grid system
+* Switched to two-week sprints instead of one-week
 
 ***
 
