@@ -120,7 +120,7 @@ General Discussion
 
 ***
 
-### Jan 21 2021 Sebastien, Ross, Andrei, Carlos
+### Jan 21 2021 Sebastien, Ross, Andrei, Carlos(late)
 * Created Kanban boards.
 * Assigned Issues.
 * Discussed movement system/look system. The player's facing is taken into account. When he tries to move in a direction he is not facing, he first rotates (this does not make the timer tick), and on the second button press moves. If he is already facing the correct direction, he moves on the first button press.
