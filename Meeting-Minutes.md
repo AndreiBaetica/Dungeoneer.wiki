@@ -3,12 +3,16 @@ Weekly Standup
 
 Ross
 * Created PR for Base Grid System
+* Will continue working though gridsyste tickets, matching player movement to grid
 
 Andrei
-* 
+* Learning 3D modeling
+* Taking Verticality movement ticket
+
 
 Seb
-* 
+* Inventory System is amost done
+* Planning to start card design afterwards
 
 General 
 *
