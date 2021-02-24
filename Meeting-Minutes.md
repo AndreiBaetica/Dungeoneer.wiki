@@ -1,3 +1,20 @@
+### Feb 17 2021 Andrei, Ross, Sebastien
+Weekly Standup
+
+Ross
+* Created PR for Base Grid System
+
+Andrei
+* 
+
+Seb
+* 
+
+General 
+*
+
+***
+
 ### Feb 17 2021 Andrei, Ross, Sebastien, Carlos(late)
 Weekly Standup
 
