@@ -17,7 +17,7 @@ Seb
 * Planning to start card design afterwards
 
 Carlos
-* _warning given to carlos about project participation so far_
+* _official warning given to carlos about project participation so far_
 
 General 
 * Disussion on lighting/day night cycle
