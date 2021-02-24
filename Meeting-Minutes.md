@@ -6,6 +6,7 @@ Ross
 * Will continue working though gridsyste tickets, matching player movement to grid
 
 Andrei
+* PR for terrain will be out today, including terrain and textures
 * Learning 3D modeling
 * Taking Verticality movement ticket
 
@@ -15,7 +16,8 @@ Seb
 * Planning to start card design afterwards
 
 General 
-*
+* Disussion on lighting/day night cycle
+* Discussion on how the player will interact with grid
 
 ***
 
