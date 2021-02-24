@@ -20,6 +20,9 @@ General
 * Disussion on lighting/day night cycle
 * Discussion on how the player will interact with grid
 
+ScreenShot of Current Build
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/814262247748665384/unknown.png)
+
 ***
 
 ### Feb 17 2021 Andrei, Ross, Sebastien, Carlos(late)
