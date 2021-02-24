@@ -1,4 +1,4 @@
-### Feb 17 2021 Andrei, Ross, Sebastien
+### Feb 24 2021 Andrei, Ross, Sebastien
 Weekly Standup
 
 Ross
