@@ -3,13 +3,14 @@ Weekly Standup
 
 Ross
 * Created PR for Base Grid System
-* Will continue working though gridsyste tickets, matching player movement to grid
+* Will continue working though gridsystem tickets
+   * matching player movement to grid
+   * drawing the grid on the map
 
 Andrei
 * PR for terrain will be out today, including terrain and textures
 * Learning 3D modeling
 * Taking Verticality movement ticket
-
 
 Seb
 * Inventory System is amost done
