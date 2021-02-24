@@ -16,6 +16,9 @@ Seb
 * Inventory System is amost done
 * Planning to start card design afterwards
 
+Carlos
+* _warning given to carlos about project participation so far_
+
 General 
 * Disussion on lighting/day night cycle
 * Discussion on how the player will interact with grid
