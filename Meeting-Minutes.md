@@ -1,3 +1,24 @@
+### Mar 03 2021 Andrei, Ross, Sebastien, Carlos
+
+Seb
+* Inventory mostly done, but it needs a real-world implementation to test properly. Will work on adding a chest that the player can interact with. Will likely take rest of sprint.
+
+Ross
+* Continuing work with grid system, binding grid to player object, and improving rendering of player.
+
+Andrei
+* Vertical movement system done. Spending rest of sprint making 3D assets.
+
+Carlos
+* Implemented base AI behaviour. PR in a day or two from now.
+
+General Discussion
+* Improve PR reviewing
+* Discussed details of inventory management
+* Discussed potential stakeholders
+
+
+
 ### Feb 24 2021 Andrei, Ross, Sebastien
 Weekly Standup
 
