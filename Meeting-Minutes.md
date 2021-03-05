@@ -1,4 +1,5 @@
 ### Mar 03 2021 Andrei, Ross, Sebastien, Carlos
+Weekly Standup
 
 Seb
 * Inventory mostly done, but it needs a real-world implementation to test properly. Will work on adding a chest that the player can interact with. Will likely take rest of sprint.
@@ -17,7 +18,7 @@ General Discussion
 * Discussed details of inventory management
 * Discussed potential stakeholders
 
-
+***
 
 ### Feb 24 2021 Andrei, Ross, Sebastien
 Weekly Standup
