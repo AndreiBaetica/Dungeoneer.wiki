@@ -1,3 +1,32 @@
+### Mar 11 2021 Andrei, Ross, Seb
+Standup
+
+Ross
+* Ross is helping out with asset creation.
+* Almost done visual grid system.
+* Will implement timer system.
+
+Seb
+* Wil continue implementing inventory systems.
+
+Andrei
+* Will take one more week to finish asset creation.
+* Will implement attack functionality afterwards.
+
+Carlos
+
+Architecture discussion:
+
+Grid system:
+We will use this for two things only: Random level generation and the visal display of a grid around the player. All in world interactions will use raycasting to check positioning.
+
+Inventory:
+Abstract inventory, extend for implementation for player inventory and storage (chests, corpses, etc.). Inventory will be a component for each game object that has one.
+
+Player:
+Separate movement and player stats into separate classes.
+
+
 ### Mar 03 2021 Andrei, Ross, Sebastien, Carlos
 Weekly Standup
 
