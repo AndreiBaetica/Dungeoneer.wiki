@@ -26,6 +26,7 @@ Abstract inventory, extend for implementation for player inventory and storage (
 Player:
 Separate movement and player stats into separate classes.
 
+***
 
 ### Mar 03 2021 Andrei, Ross, Sebastien, Carlos
 Weekly Standup
