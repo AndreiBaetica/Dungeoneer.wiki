@@ -1,4 +1,4 @@
-### Mar 11 2021 Andrei, Ross, Seb
+### Mar 11 2021 Andrei, Ross, Seb, Carlos
 Standup
 
 Ross
@@ -14,6 +14,8 @@ Andrei
 * Will implement attack functionality afterwards.
 
 Carlos
+* Will finish first AI ticket today.
+* Will implement damage indicator after.
 
 Architecture discussion:
 
