@@ -1,5 +1,5 @@
-### Mar 11 2021 Andrei, Ross, Seb, Carlos
-Standup
+### Mar 11 2021 Andrei, Ross, Seb, Carlos (late)
+Weekly standup
 
 Ross
 * Ross is helping out with asset creation.
