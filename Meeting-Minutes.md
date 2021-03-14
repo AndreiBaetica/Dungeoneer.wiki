@@ -4,6 +4,7 @@ Stakeholder meeting
  * Introduced Siomeon to project, and explained goals for the next month.
  * Simeon will be joining sprint retrospective meetings from now on.
 
+***
 
 ### Mar 11 2021 Andrei, Ross, Seb, Carlos (late)
 Weekly standup
