@@ -1,25 +1,39 @@
 ### Mar 16 2021 Andrei, Ross, Seb, Carlos
 Weekly Standup
+
 Andrei
 * Continued making 3D models. almost done with it.
+
 Currently working on:
+
 * Looking for a way to create the merchants’ tent without having too many polygons which creates performance problems.
 * Will start working on the player attack once the 3D models are done.
+
 Seb
+
 * Finished creating the chest object. It now has a collision range, and the player can interact with it by left clicking it if they are on the neighbouring squares. 
+
 Currently working on:
+
 * Will make the UI for the chest inventory.
 * Planning on implementing the inventory logic for the player and the chest. Going to require adding the logic to transfer items from one to the other.
+
 Ross
+
 Currently working on:
+
 * Finish the barrel 3D model that will be used for the chest object.
 * Finish the building’s roofs models.
 * Want to finish up with the grid system (clean up)
 * Going to investigate using circle ci to start doing some unit testing.
+
 Carlos
+
 * Made code for the turn controller used for the player and the enemies. (Similar to the timer system ticket).
 * Showed demo of the ai following the player.
+
 Currently working on:
+
 * Planning on creating a pull request if his branch will be up to date and not conflicting with master.
 
 ***
