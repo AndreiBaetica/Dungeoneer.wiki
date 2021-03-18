@@ -1,3 +1,9 @@
+### Mar 18 2021 Andrei, Ross, Seb, Carlos
+
+Discussed ticket priority and planning for presentation prototype 
+
+***
+
 ### Mar 16 2021 Andrei, Ross, Seb, Carlos
 Weekly Standup
 
