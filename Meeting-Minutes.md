@@ -1,6 +1,9 @@
 ### Mar 18 2021 Andrei, Ross, Seb, Carlos
 
-Discussed ticket priority and planning for presentation prototype 
+* Discussed ticket priority and planning for presentation prototype 
+* Discussed sprint progress
+* Seb demoed inventory progress
+ ![](https://media.discordapp.net/attachments/789961804016386121/822217382331678770/unknown.png?width=1365&height=676)
 
 ***
 
