@@ -1,3 +1,13 @@
+### Mar 23 2021 Andrei, Ross, Seb, Carlos
+
+* Discussed sprint progress
+* Discussed Timer architecture
+
+* discussed artsyle and camera
+
+
+***
+
 ### Mar 18 2021 Andrei, Ross, Seb, Carlos
 
 * Discussed ticket priority and planning for presentation prototype 
