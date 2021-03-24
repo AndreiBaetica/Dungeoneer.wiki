@@ -6,7 +6,7 @@
 * Merged in Gridsystem(merge conflicts)
 * Preparing to merge inventor
 
-* discussed artsyle and camera
+* discussed artsyle and camera (various character style prototypes pictured)
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/824074825067790336/image.png?width=1089&height=676)
 
 ***
