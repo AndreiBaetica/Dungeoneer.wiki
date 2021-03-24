@@ -2,9 +2,12 @@
 
 * Discussed sprint progress
 * Discussed Timer architecture
+* Merged in AI
+* Merged in Gridsystem(merge conflicts)
+* Preparing to merge inventor
 
 * discussed artsyle and camera
-
+![<Image not loading>](https://files.slack.com/files-pri/T01GSTQC8GK-F01SXL6TACQ/image.png)
 
 ***
 
