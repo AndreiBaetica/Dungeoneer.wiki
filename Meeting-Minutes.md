@@ -7,7 +7,7 @@
 * Preparing to merge inventor
 
 * discussed artsyle and camera
-![<Image not loading>](https://files.slack.com/files-pri/T01GSTQC8GK-F01SXL6TACQ/image.png)
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/824074825067790336/image.png?width=1089&height=676)
 
 ***
 
