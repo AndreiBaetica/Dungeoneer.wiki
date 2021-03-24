@@ -8,4 +8,4 @@ Welcome to the Dungeoneer wiki!
 
 [Concept Drawings](https://github.com/AndreiBaetica/Dungeoneer/wiki/Concept-Drawings)
 
-[Architecture Drawing](https://github.com/AndreiBaetica/Dungeoneer/wiki/Architecture-Drawing)
+[Architecture Drawing](https://github.com/AndreiBaetica/Dungeoneer/wiki/Architecture-Drawings)
