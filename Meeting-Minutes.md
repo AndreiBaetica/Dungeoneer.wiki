@@ -1,3 +1,25 @@
+### Mar 30 2021 Andrei, Ross, Seb, Carlos
+
+Standup
+
+Andrei
+* Working on the gamemanager/game loop system
+* Ran into unity architecture issues, needs more research
+
+Ross
+* Cleaning up the repos
+
+Seb
+* Finished the ineventory system
+* drag and drop items
+* items can stack, can be deleted, or used
+
+Carlos
+*
+
+
+***
+
 ### Mar 25 2021 Andrei, Ross, Seb, Carlos
 
 * Knowledge transfer on attaching models to game objects
