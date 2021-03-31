@@ -1,3 +1,12 @@
+### Mar 31 2021 Andrei, Ross, Seb, Carlos, Martin Brisson (stakeholder)
+
+* Met with second stake holder
+* brought theme up to date with our project and progess
+* recieved feedback and scheduled another meeting
+
+
+***
+
 ### Mar 30 2021 Andrei, Ross, Seb, Carlos
 
 Standup
