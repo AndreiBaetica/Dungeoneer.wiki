@@ -8,6 +8,7 @@ Andrei
 
 Ross
 * Cleaning up the repos
+* Adding to the wiki in prep for end of semester
 
 Seb
 * Finished the ineventory system
@@ -15,7 +16,7 @@ Seb
 * items can stack, can be deleted, or used
 
 Carlos
-*
+* Working on implementing smart merge tool
 
 
 ***
