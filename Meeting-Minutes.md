@@ -1,3 +1,11 @@
+### Mar 25 2021 Andrei, Ross, Seb, Carlos
+
+* Knowledge transfer on attaching models to game objects
+* Refined backlog
+* Group PR merge conflict fixing
+
+***
+
 ### Mar 23 2021 Andrei, Ross, Seb, Carlos
 
 * Discussed sprint progress
