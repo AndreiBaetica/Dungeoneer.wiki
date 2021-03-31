@@ -6,6 +6,16 @@
 
 ***
 
+### Mar 24 2021 Andrei, Ross, Seb, Carlos, Simeon(stakeholder)
+
+Meeting with stakeholder
+
+* Sprint RetroSpective 
+* Demo progress of past sprint
+* Sprint planning meeting
+
+***
+
 ### Mar 23 2021 Andrei, Ross, Seb, Carlos
 
 * Discussed sprint progress
