@@ -17,7 +17,7 @@ Seb
 * items can stack, can be deleted, or used
 
 Carlos
-* Working on implementing smart merge tool
+* Working on implementing smart merge tool for unity scenes
 
 
 ***
