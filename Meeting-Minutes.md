@@ -9,6 +9,7 @@ Andrei
 Ross
 * Cleaning up the repos
 * Adding to the wiki in prep for end of semester
+* Creating more tickets to clean repo, add more testing, writup more wiki, add readmes
 
 Seb
 * Finished the ineventory system
