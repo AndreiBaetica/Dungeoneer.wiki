@@ -27,4 +27,6 @@ Meeting Minutes are kept in the wiki:
 * Every other Sprint planning meeting we also have stakeholder Simeon join.
 * Extra meetings are planned as nessisary, and planned to discuss the project when stakeholders are available.
 
+***
+
 Additional Wiki pages can be found on the sidebar to the right
