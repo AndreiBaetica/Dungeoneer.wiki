@@ -1,4 +1,4 @@
-Welcome to the Dungeoneer wiki!
+# Welcome to the Dungeoneer wiki!
 
 [Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
 
@@ -11,7 +11,7 @@ Group Members:
 
 ***
 
-WorkFlow:
+### WorkFlow:
 
 We are keeping track of sprints using github projects, viewable under the Projects tab. Each sprint has its own labbeled project board. Past sprints are closed projects, but viewable under the closed tab in Projects.
 
@@ -20,6 +20,7 @@ Requirements are kept track in github's Issues/ Issue traking. In the wiki, comm
 https://github.com/AndreiBaetica/Dungeoneer/issues
 
 ***
+### Meeting Minutes
 
 Meeting Minutes are kept in the wiki page:
 [Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
@@ -28,6 +29,7 @@ Meeting Minutes are kept in the wiki page:
 * Extra meetings are planned as nessisary, and planned to discuss the project when stakeholders are available.
 
 ***
+### Running the Project
 
 If you would like to run a demo of the project please look at our github releases for an executable. Otherwise you can view and build the project in Unity yourself: 
 
