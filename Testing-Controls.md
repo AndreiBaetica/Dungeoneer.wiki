@@ -1,3 +1,5 @@
+Here are the current game controls to our build:
+
 WASD - Move/look up, left, down, right respectively
 
 E - Interact with pouch
