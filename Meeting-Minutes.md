@@ -14,6 +14,11 @@ Seb
 * windows user got corrupted :(
 * PR comments have been addressed today, PR to be merged today
 
+Ross
+* wrote up and updated repo wiki
+* working on github actions CI integration
+
+
 
 ***
 
