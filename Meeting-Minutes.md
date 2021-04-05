@@ -1,9 +1,27 @@
+### April 5 2021 Andrei, Ross, Seb, Carlos
+
+Standup
+
+Andrei
+* PR for gameloop soon
+* No time to import blue guy sprite, we will use the bandit sprite for both AI and player for demo
+* will work on populate map afterward to set up scenes for presentation
+
+Carlos
+* continue looking into merging tool
+
+Seb
+* windows user got corrupted :(
+* PR comments have been addressed today, PR to be merged today
+
+
+***
+
 ### Mar 31 2021 Andrei, Ross, Seb, Carlos, Martin Brisson (stakeholder)
 
 * Met with second stake holder
 * brought theme up to date with our project and progess
 * recieved feedback and scheduled another meeting
-
 
 ***
 
