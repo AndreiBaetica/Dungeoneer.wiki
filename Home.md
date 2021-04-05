@@ -1,16 +1,25 @@
 Welcome to the Dungeoneer wiki!
 
+[Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
+
+Group Members: 
+
+* Andrei Baetica
+* Ross Baumgartner
+* Sébastien Gorman
+* Carlos Hernandez
+
 WorkFlow:
 
 We are keeping track of sprints using github projects, viewable under the Projects tab. Each sprint has its own labbeled project board. Past sprints are closed projects, but viewable under the closed tab in Projects.
 
+Requirements are kept track in github's Issues/ Issue traking. In the wiki, comments ect, we use the words "Issue" and "Ticket" interchangeably.
 
-[Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
-
+Meeting Minutes are kept in the wiki:
 [Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
 
-[Project Requirements](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Requirements)
+We meet twice weekly for standups, and have a third meeting on sprint rollover weeks to discuss the past sprint and plan the next one.
+Every other Sprint planning meeting we also have stakeholder Simeon join.
+Extra meetings are planned as nessisary, and planned to discuss the project when stakeholders are available.
 
-[Concept Drawings](https://github.com/AndreiBaetica/Dungeoneer/wiki/Concept-Drawings)
-
-[Architecture Drawing](https://github.com/AndreiBaetica/Dungeoneer/wiki/Architecture-Drawings)
+Additional Wiki pages can be found on the sidebar to the right
