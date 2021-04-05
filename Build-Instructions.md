@@ -9,3 +9,4 @@ We will post executable releases on github as we progress, this will be the easi
 7. In the top middle of your Unity environment there is a menu of three buttons, click on the play button to run the game
 8. The game will run in the "Game" tab
 
+Controls - https://github.com/AndreiBaetica/Dungeoneer/wiki/Tetsing-Controls
