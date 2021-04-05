@@ -21,7 +21,7 @@ https://github.com/AndreiBaetica/Dungeoneer/issues
 
 ***
 
-Meeting Minutes are kept in the wiki:
+Meeting Minutes are kept in the wiki page:
 [Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
 * We meet twice weekly for standups, and have a third meeting on sprint rollover weeks to discuss the past sprint and plan the next one.
 * Every other Sprint planning meeting we also have stakeholder Simeon join.
