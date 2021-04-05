@@ -2,7 +2,7 @@
 ***
 # Welcome to the Dungeoneer wiki!
 
-Dungeoneer is a 2D rogue-like turn-based dungeon crawler that challenges the player to reach
+Dungeoneer is a 2D [rogue-like](https://en.wikipedia.org/wiki/Roguelike) turn-based dungeon crawler that challenges the player to reach
 deeper and deeper floors. The game is set on a 2D grid board and the player uses a
 predetermined deck of cards to cast abilities and defeat monsters to travel through the
 dungeon.
