@@ -9,12 +9,16 @@ Group Members:
 * Sébastien Gorman
 * Carlos Hernandez
 
+***
+
 WorkFlow:
 
 We are keeping track of sprints using github projects, viewable under the Projects tab. Each sprint has its own labbeled project board. Past sprints are closed projects, but viewable under the closed tab in Projects.
 
 Requirements are kept track in github's Issues/ Issue traking. In the wiki, comments ect, we use the words "Issue" and "Ticket" interchangeably.
 https://github.com/AndreiBaetica/Dungeoneer/issues
+
+***
 
 Meeting Minutes are kept in the wiki:
 [Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
