@@ -50,7 +50,10 @@ https://unity.com/how-to/how-architect-code-your-project-scales
 
 
 ## Stakeholders
-Our main stakeholder will be the open market, but this will only be possible in the late stages of the project once the game is very close to complete (if it is released too early, players will not be able to enjoy it very much and its reputation will suffer). Until then, we aim to recruit acquaintances for feedback.
+This is an open market project that we have conceptualized ourselves. Our stakeholders are people in the Software Engineering industry who are interested on our project. They will provide feedback on our ideas, implementation, and workflow.
+
+* Simeon Gordon
+* Martin Brisson
 
 
 ## Legal and Social Issues
