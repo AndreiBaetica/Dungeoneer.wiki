@@ -18,7 +18,11 @@ Ross
 * wrote up and updated repo wiki
 * working on github actions CI integration
 
-
+Plans before sprint end
+* Github release
+* updated architecture diagram
+* update sprites for demo
+* merge sebs and andries prs
 
 ***
 
