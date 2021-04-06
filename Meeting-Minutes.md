@@ -1,3 +1,10 @@
+### April 6 2021 Andrei, Ross, Seb, Carlos
+
+* Discuss architecture to recreate our archiutecture diagram
+* came together to knowledge transfer the architecture of what we've been working on
+
+***
+
 ### April 5 2021 Andrei, Ross, Seb, Carlos
 
 Standup
