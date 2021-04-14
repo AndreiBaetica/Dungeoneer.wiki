@@ -1,7 +1,18 @@
+### April 14 2021 Andrei, Ross, Seb, Martin Brisson (Stakeholder)
+
+* Discussed progress so far.
+* Agreed on continuing to meet once a month during the summer (next meeting May 26th).
+* Gave us game suggestions that we should take a look at for inspiration for specific mechanics.
+* Gave us an idea for an energy system that could add more skill expression in the game. (arc the lad twilight of the spirits, valkyria chronicles)
+* Made us rethink our whole skill vs exploration aspects of the game and the impact that each aspect would have on the final product.
+* Agreed to have an official meeting soon to talk about this skill vs exploration subject in depth and come up with a plan that will be required to pursue further development of the dungeon side of the game and it's random generation of the rooms.
+
+***
+
 ### April 6 2021 Andrei, Ross, Seb, Carlos
 
 * Discuss architecture to recreate our archiutecture diagram
-* came together to knowledge transfer the architecture of what we've been working on
+* Came together to knowledge transfer the architecture of what we've been working on
 
 ***
 
