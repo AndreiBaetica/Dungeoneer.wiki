@@ -1,3 +1,10 @@
+### April 21 2021 Andrei, Ross, Seb, Simeon (Stakeholder)
+
+* Sprint retro & Sprint planning
+* Planned day-long meeting next week to discuss gameplay and art direction
+
+***
+
 ### April 14 2021 Andrei, Ross, Seb, Martin Brisson (Stakeholder)
 
 * Discussed progress so far.
