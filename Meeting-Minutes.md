@@ -1,3 +1,32 @@
+### April 29 2021 Andrei, Ross, Seb
+
+Summer Planning
+
+* 
+
+Standup
+
+Andrei
+
+* looking at particle systems and dynamic lighting
+* leaving sprite normalmaps for later as they are time consuming
+
+Seb
+
+* working on pouch collision bug
+* will work on creating a template for the cards
+
+Ross
+
+* Out for this sprint as away from computer
+
+Carlos
+
+* Testing merge tool
+
+
+***
+
 ### April 21 2021 Andrei, Ross, Seb, Simeon (Stakeholder)
 
 * Sprint retro & Sprint planning
