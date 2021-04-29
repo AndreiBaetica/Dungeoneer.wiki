@@ -2,7 +2,18 @@
 
 Summer Planning
 
-* 
+Summer MVP
+
+* Create our basic gameplay loop
+   * generate 4 basic rooms, then the boss room, then send the player to the home base
+   * enemies powering up
+   * a boss
+* equipables
+* card system template
+* title screen
+* options
+* game over screen
+
 
 Standup
 
