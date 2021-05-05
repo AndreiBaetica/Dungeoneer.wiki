@@ -1,3 +1,12 @@
+### May 5 2021 Andrei, Ross, Seb
+
+Sprint Retro
+
+Andrei
+* finished dynamic lighting and effects spikes
+
+***
+
 ### April 29 2021 Andrei, Ross, Seb
 
 Summer Planning
