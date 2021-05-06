@@ -5,6 +5,7 @@
   * tree architecture
   * https://github.com/AndreiBaetica/Dungeoneer/issues/110
 
+* cleaned issue board
 
 Sprint Retro
 
