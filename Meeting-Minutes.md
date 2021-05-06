@@ -1,4 +1,4 @@
-### May 5 2021 Andrei, Ross, Seb
+### May 5 2021 Andrei, Ross, Seb, Carlos
 
 * discussed level generation
   * rooms will be premade and exits will be donoted by codes that can be checked to see if they line up
