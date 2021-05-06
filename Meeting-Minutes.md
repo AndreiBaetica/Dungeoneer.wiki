@@ -1,5 +1,11 @@
 ### May 5 2021 Andrei, Ross, Seb
 
+* discussed level generation
+  * rooms will be premade and exits will be donoted by codes that can be checked to see if they line up
+  * tree architecture
+  * https://github.com/AndreiBaetica/Dungeoneer/issues/110
+
+
 Sprint Retro
 
 Andrei
