@@ -4,6 +4,10 @@
   * rooms will be premade and exits will be donoted by codes that can be checked to see if they line up
   * tree architecture
   * https://github.com/AndreiBaetica/Dungeoneer/issues/110
+  * drawings: 
+  * ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/839657614119927838/unknown.png)
+  * ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/839658854199590932/unknown.png)
+
 
 * cleaned issue board
 
