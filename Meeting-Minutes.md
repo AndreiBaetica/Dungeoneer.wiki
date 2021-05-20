@@ -3,7 +3,7 @@
 * Card visual design
   * Images posted in concept art page
 
-Ghanges needed:
+Changes needed:
 nameplate metal border -- add surface details
 image border -- U shaped ornate metal border, thin, metal holders for gems
 description -- make concave
