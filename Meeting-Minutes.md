@@ -4,10 +4,15 @@
   * Images posted in concept art page
 
 Changes needed:
+
 nameplate metal border -- add surface details
+
 image border -- U shaped ornate metal border, thin, metal holders for gems
+
 description -- make concave
+
 background -- add tint depending on card type, ornate indents
+
 gems -- larger, closer to centre
 
 
