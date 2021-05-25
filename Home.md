@@ -24,15 +24,16 @@ https://github.com/AndreiBaetica/Dungeoneer/issues
 
 Meeting Minutes are kept in the wiki page:
 
-[Winter Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
+[1 Winter Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
 
-[Summer Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Summer-Term-Meeting-Minutes)
+[2 Summer Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Summer-Term-Meeting-Minutes)
 
 * We meet twice weekly for standups, and have a third meeting on sprint rollover weeks to discuss the past sprint and plan the next one.
 * Every other Sprint planning meeting we also have stakeholder Simeon join.
 * Extra meetings are planned as nessisary, and planned to discuss the project when stakeholders are available.
 
 ***
+
 ### Running the Project
 
 If you would like to run a demo of the project please look at our github releases for an executable. Or look at our github actions build action for a built executable artifact. Otherwise you can view and build the project in Unity yourself: 
