@@ -24,9 +24,9 @@ https://github.com/AndreiBaetica/Dungeoneer/issues
 
 Meeting Minutes are kept in the wiki page:
 
-[1 Winter Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
+[Winter Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
 
-[2 Summer Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Summer-Term-Meeting-Minutes)
+[Summer Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Summer-Term-Meeting-Minutes)
 
 * We meet twice weekly for standups, and have a third meeting on sprint rollover weeks to discuss the past sprint and plan the next one.
 * Every other Sprint planning meeting we also have stakeholder Simeon join.
