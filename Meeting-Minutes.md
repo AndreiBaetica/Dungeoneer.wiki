@@ -15,12 +15,13 @@ background -- add tint depending on card type, ornate indents
 
 gems -- larger, closer to centre
 
-
+***
 
 ### May 19 2021 Simeon, Andrei, Ross, Seb, Carlos
 
 *Sprint Retro, sprint planning, backlog grooming.
 
+***
 
 ### May 5 2021 Andrei, Ross, Seb, Carlos
 
