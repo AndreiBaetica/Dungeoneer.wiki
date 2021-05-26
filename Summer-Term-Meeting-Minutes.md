@@ -1,3 +1,18 @@
+### May 25 2021 Andrei, Ross, Seb, Carlos
+
+* Testing random level generation alg
+
+Example run: 
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/846904320732823582/image_4.png?width=633&height=676)
+
+***
+
+### May 20 2021 Andrei, Ross, Seb, Carlos
+
+* Planning Random level generation alg testing
+
+***
+
 ### May 19 2021 Andrei, Ross, Seb
 
 * Card visual design
