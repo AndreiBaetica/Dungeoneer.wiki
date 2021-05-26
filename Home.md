@@ -24,7 +24,7 @@ https://github.com/AndreiBaetica/Dungeoneer/issues
 
 Meeting Minutes are kept in the wiki page:
 
-[Winter Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Meeting-Minutes)
+[Winter Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Winter-Term-Meeting-Minutes)
 
 [Summer Term Meeting Minutes](https://github.com/AndreiBaetica/Dungeoneer/wiki/Summer-Term-Meeting-Minutes)
 
