@@ -1,4 +1,18 @@
-### May 25 2021 Andrei, Ross, Seb, Carlos
+# June 1 2021 Andrei, Ross, Seb
+
+* Standup
+* Discussed committing to less tickets each over summer, as we are not finishing sprints fully due to full-time jobs.
+* Discussed player difficulty curves and endless mode
+* Discussed the merchant system
+* Misc technical discussions
+
+### Merchant
+The merchant will sell game modifiers (ie. you take more damage, but also deal more) that affect the dungeons.
+The player will be able to purchase them with currency gathered in previous runs. (money is not lost on death)
+The player will have a set number of slots to fill with modifiers.
+Purchased modifiers can be swapped out at any time before a run, with no need to re-purchase.
+
+# May 25 2021 Andrei, Ross, Seb, Carlos
 
 * Testing random level generation alg
 
@@ -8,13 +22,13 @@ Example run:
 
 ***
 
-### May 20 2021 Andrei, Ross, Seb, Carlos
+# May 20 2021 Andrei, Ross, Seb, Carlos
 
 * Planning Random level generation alg testing
 
 ***
 
-### May 19 2021 Andrei, Ross, Seb
+# May 19 2021 Andrei, Ross, Seb
 
 * Card visual design
   * Images posted in concept art page
@@ -33,13 +47,13 @@ gems -- larger, closer to centre
 
 ***
 
-### May 19 2021 Simeon, Andrei, Ross, Seb, Carlos
+# May 19 2021 Simeon, Andrei, Ross, Seb, Carlos
 
 *Sprint Retro, sprint planning, backlog grooming.
 
 ***
 
-### May 5 2021 Andrei, Ross, Seb, Carlos
+# May 5 2021 Andrei, Ross, Seb, Carlos
 
 * discussed level generation
   * rooms will be premade and exits will be donoted by codes that can be checked to see if they line up
