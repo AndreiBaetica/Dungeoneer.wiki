@@ -7,10 +7,23 @@
 * Misc technical discussions
 
 ### Merchant
-The merchant will sell game modifiers (ie. you take more damage, but also deal more) that affect the dungeons.
-The player will be able to purchase them with currency gathered in previous runs. (money is not lost on death)
-The player will have a set number of slots to fill with modifiers.
-Purchased modifiers can be swapped out at any time before a run, with no need to re-purchase.
+* The merchant will sell game modifiers (ie. you take more damage, but also deal more) that affect the dungeons.
+* The player will be able to purchase them with currency gathered in previous runs. (money is not lost on death)
+* The player will have a set number of slots to fill with modifiers.
+* Purchased modifiers can be swapped out at any time before a run, with no need to re-purchase.
+
+### Endless mode
+* An extension of the finite game mode
+* After completing the final area, the player can then proceed into a new "hell" area. This area differs from the others in that it has infinite stages.
+* Difficulty will ramp up with each stage until the player dies.
+
+### Difficulty curve
+* Each area will  have a unique set of enemies, stronger than the set from the previous area.
+* Each area has several stages. In the first stage the weakest enemies of that area will be common, in later stages it will be the opposite.
+* Loot is pre-defined per enemy type, and is proportinal to how hard it is to kill that enemy.
+* Rare loot-rooms will contain very good items, better than what most enemies will drop.
+
+
 
 # May 25 2021 Andrei, Ross, Seb, Carlos
 
