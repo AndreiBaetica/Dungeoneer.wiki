@@ -22,10 +22,10 @@ This sprint:
 
 Feedback
 * player needs more incentive to fight enemies, this could be added
-  ** currency
-  ** points
-  ** items drop
-  ** exp
+  * currency
+  * points
+  * items drop
+  * exp
 
 ***
 
