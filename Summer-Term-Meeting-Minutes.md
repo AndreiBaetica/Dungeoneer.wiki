@@ -23,7 +23,7 @@
 * Loot is pre-defined per enemy type, and is proportinal to how hard it is to kill that enemy.
 * Rare loot-rooms will contain very good items, better than what most enemies will drop.
 
-
+***
 
 # May 25 2021 Andrei, Ross, Seb, Carlos
 
