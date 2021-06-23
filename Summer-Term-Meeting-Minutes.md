@@ -11,7 +11,7 @@
 This sprint
 * Ross will work on attack scripts for cards on activation of the card as well as sprites
 * Andre will work on creating rooms out of the assets made last sprint
-* Seb will work on scripts and UI for teh card, deck and shuffling the cards
+* Seb will work on scripts and UI for the card, deck and shuffling the cards
 * Carlos will work on game over screen and menus
 
 ***
