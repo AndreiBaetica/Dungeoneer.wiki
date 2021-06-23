@@ -1,3 +1,21 @@
+# June 23 2021 Andrei, Ross, Seb, Carlos
+
+* Discussion on Menu and UI architecture
+
+***
+
+# June 16 2021 Andrei, Ross, Seb, Carlos, Simeon(stakeholder)
+
+* Sprint Retrospective and sprint planning with Simeon
+
+This sprint
+* Ross will work on attack scripts for cards on activation of the card as well as sprites
+* Andre will work on creating rooms out of the assets made last sprint
+* Seb will work on scripts and UI for teh card, deck and shuffling the cards
+* Carlos will work on game over screen and menus
+
+***
+
 # June 1 2021 Andrei, Ross, Seb
 
 * Standup
