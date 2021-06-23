@@ -16,6 +16,19 @@ This sprint:
 
 ***
 
+# June 9 2021 Andrei, Ross, Seb, Carlos, Martin Brisson (Stakeholder)
+
+* Showcased progress to Martin, received feedback
+
+Feedback
+* player needs more incentive to fight enemies, this could be added
+  ** currency
+  ** points
+  ** items drop
+  ** exp
+
+***
+
 # June 1 2021 Andrei, Ross, Seb
 
 * Standup
