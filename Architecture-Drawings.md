@@ -6,6 +6,9 @@
 
 ![image not loading](https://media.discordapp.net/attachments/801615495794262056/829083306485088296/Capstone_arch_3.png?width=1440&height=474)
 
+![image not loading](https://media.discordapp.net/attachments/801615495794262056/862106771597950976/UIManagerDiagram.png?width=331&height=468)
+
+
 ***
 
 # AI
