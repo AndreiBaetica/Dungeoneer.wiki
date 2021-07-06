@@ -9,6 +9,7 @@
 ## Proposal
 * A DungeonInitializer gameobject in the scene that builds the level in the Start() method. From the 2D array, we have, it should be as simple as multiplying the indices by 15 (the dimensions of our rooms) and spawning them at that location.
 * Creation of a config file (.ini, maybe .json?) to contain the currently hardcoded inputs of DungeonGenerator (minRooms should be enough, from that we can calculate the starting room location), and all the level-specific configs.
+* Dungeon scene should be created programatically at runtime. Each level is its own scene.
 
 
 ## Concerns
