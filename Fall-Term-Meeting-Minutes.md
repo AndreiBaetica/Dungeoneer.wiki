@@ -1,5 +1,15 @@
 # Sept 8 2021 Andrei, Ross, Seb, Carlos
 
+* Save functionality
+  * save after you finish each floor or at home area
+  * will generate a new level when you load a save so saving mid level is not a function
+
+  * save will save your inventory, health, mana, money, and wheather you are in the home area or what dungeon level you are on
+
+***
+
+# Sept 8 2021 Andrei, Ross, Seb, Carlos
+
 * Regruoping after a break in August
 
 * created tickets and projects for needed features
@@ -12,3 +22,5 @@
   * Have game up and user downloads and feedback by December presentation
 
 ***
+
+
