@@ -1,6 +1,6 @@
 # Sept 10 2021 Andrei, Ross, Seb, Carlos
 
-* Save functionality
+* Discussion about save functionality
   * save after you finish each floor or at home area
   * will generate a new level when you load a save so saving mid level is not a function
 
