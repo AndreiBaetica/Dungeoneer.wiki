@@ -2,6 +2,11 @@
 
 [Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
 
+Dungeoneer is a 3D [rogue-like](https://en.wikipedia.org/wiki/Roguelike) turn-based dungeon crawler that challenges the player to reach
+deeper and deeper floors. The game is set on a 2D grid board and the player uses a
+predetermined deck of cards to cast abilities and defeat monsters to travel through the
+dungeon.
+
 Group Members: 
 
 * Andrei Baetica
