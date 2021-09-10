@@ -4,7 +4,7 @@
   * save after you finish each floor or at home area
   * will generate a new level when you load a save so saving mid level is not a function
 
-  * save will save your inventory, health, mana, money, and wheather you are in the home area or what dungeon level you are on
+  * save will save your inventory, health, mana, money, unlocks, and whether you are in the home area or what dungeon level you are on
 
 ***
 
