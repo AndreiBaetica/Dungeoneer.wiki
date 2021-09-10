@@ -15,7 +15,7 @@
 * created tickets and projects for needed features
   * merchant system, audio, menu system
 * arranged new meeting times 
-  * standup Friday at 1:00pm
+  * standups Tuesday at 6:00pm, Friday at 2:00pm
 * everyone has work that they can start on
 * created goals and timelines for this semester
   * Apply to have game on Steam before November presentation
