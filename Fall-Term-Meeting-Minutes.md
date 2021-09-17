@@ -12,13 +12,13 @@
 
 * Discussed usable sound assets from asset pack that we purchased, these sounds will be incorporated into the game at a later date. Andrei will look more into what we have available to us.
 
-* Discussed Player Card attack ticket (#123), raycasting will need to be used for hit detection on the players attacks for this ticket. Ross will look into how we used ray casting last term and build on that.
+* Discussed Player Card attack ticket [123](https://github.com/AndreiBaetica/Dungeoneer/issues/123), raycasting will need to be used for hit detection on the players attacks for this ticket. Ross will look into how we used ray casting last term and build on that.
 
-* Seb is working on #129, currently working on shuffle logic and screen for cards. 
+* Seb is working on [129](https://github.com/AndreiBaetica/Dungeoneer/issues/129), currently working on shuffle logic and screen for cards. 
 
-* PR for #120 is being reworked by Sebastien also 
+* PR for [#120](https://github.com/AndreiBaetica/Dungeoneer/issues/120) is being reworked by Sebastien also 
 
-* Carlos has made good progress on https://github.com/AndreiBaetica/Dungeoneer/issues/134, demo'd current state. Branch just needs to be cleaned up and PR should be out by next week
+* Carlos has made good progress on [134](https://github.com/AndreiBaetica/Dungeoneer/issues/134), demo'd current state. Branch just needs to be cleaned up and PR should be out by next week
 
 ***
 
