@@ -18,7 +18,7 @@
 
 * PR for #120 is being reworked by Sebastien also 
 
-* Carlos has made good progress on #134, demo'd current state. Branch just needs to be cleaned up and PR should be out by next week
+* Carlos has made good progress on https://github.com/AndreiBaetica/Dungeoneer/issues/134, demo'd current state. Branch just needs to be cleaned up and PR should be out by next week
 
 ***
 
