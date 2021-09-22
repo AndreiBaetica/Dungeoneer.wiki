@@ -12,10 +12,10 @@
 * Sprint retro and planning for next sprint : https://github.com/AndreiBaetica/Dungeoneer/projects/18
 
 * Our next goals:
-* * Get main menu working completly (including exit game and exit to menu)
-* * Decouple the game UI from the game scenes
-* * Add card deck 
-* * Create test cases for player stats and attacks
+ * Get main menu working completly (including exit game and exit to menu)
+ * Decouple the game UI from the game scenes
+ * Add card deck 
+ * Create test cases for player stats and attacks
 
 
 ***
