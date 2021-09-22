@@ -8,6 +8,10 @@
 
 ![Card art](https://media.discordapp.net/attachments/801615495794262056/890359875316645928/unknown.png)
 
+
+* Sprint retro and planning for next sprint : https://github.com/AndreiBaetica/Dungeoneer/projects/18
+
+
 ***
 
 # Sept 17 2021 Andrei, Ross, Seb, Carlos
