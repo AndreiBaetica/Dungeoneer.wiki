@@ -1,3 +1,13 @@
+# Sept 10 2021 Andrei, Ross, Seb, Carlos
+
+* Merged [#134](https://github.com/AndreiBaetica/Dungeoneer/issues/134) Save/Load functionality issue
+![Image of save load](https://media.discordapp.net/attachments/801615495794262056/890359980174225459/unknown.png?width=810&height=328)
+
+* Merged [#122](https://github.com/AndreiBaetica/Dungeoneer/issues/122) Card Art issue
+![Card art](https://media.discordapp.net/attachments/801615495794262056/890359875316645928/unknown.png)
+
+***
+
 # Sept 17 2021 Andrei, Ross, Seb, Carlos
 
 ## Progress Update
