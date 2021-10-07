@@ -47,7 +47,11 @@ If you would like to run a demo of the project please look at our github release
 
 [releases](https://github.com/AndreiBaetica/Dungeoneer/releases)
 
-Or look at our github actions build action for a built executable artifact. Otherwise you can view and build the project in Unity yourself: 
+Or look at our github actions build action for a built executable artifact:
+
+[Build Action](https://github.com/AndreiBaetica/Dungeoneer/actions/workflows/Build%20Project.yml)
+
+Otherwise you can view and build the project in Unity yourself: 
 
 [Build Instructions](https://github.com/AndreiBaetica/Dungeoneer/wiki/Build-Instructions)
 
