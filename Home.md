@@ -45,6 +45,8 @@ Meeting Minutes are kept in the wiki page:
 
 If you would like to run a demo of the project please look at our github releases for an executable. Or look at our github actions build action for a built executable artifact. Otherwise you can view and build the project in Unity yourself: 
 
+[releases](https://github.com/AndreiBaetica/Dungeoneer/releases)
+
 [Build Instructions](https://github.com/AndreiBaetica/Dungeoneer/wiki/Build-Instructions)
 
 ***
