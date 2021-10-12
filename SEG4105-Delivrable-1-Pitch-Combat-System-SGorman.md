@@ -31,13 +31,13 @@ In the beginning of our project, we decided that using a card system would not o
 Attack type cards should have three basic characteristics: a damage number, a range, and a radius. With this combination, we can do small spells that travel far and only hit one square, to spells that his enemies surrounding the player, to any combination of those core concepts. Here are a few examples of spells following this formula:
 ![3 Attack Examples](https://cdn.discordapp.com/attachments/801615495794262056/897357316318445628/unknown.png)
  
-PLAYER
+PLAYER = orange
 
-RANGE
+RANGE = green
 
-RADIUS
+RADIUS = red
 
-SQUARES HIT
+SQUARES HIT = blue
 
 As you can see in these 3 examples, the values for range and radius would be (from left to right)
 
@@ -53,15 +53,15 @@ Here is an example of what would generally be considered a “smart” way to us
 
 ![Shielding Simulation](https://cdn.discordapp.com/attachments/801615495794262056/897357407095754792/unknown.png)
  
-PLAYER
+PLAYER = orange
 
-PLAYER PATH
+PLAYER PATH = purple
 
-ENEMY
+ENEMY = red
 
-ENEMY PATH (Circle is melee attack from enemy)
+ENEMY PATH (Circle is melee attack from enemy) = dark red
 
-GOOD TIME TO ARMOR UP BEFORE TAKING DAMAGE
+GOOD TIME TO ARMOR UP BEFORE TAKING DAMAGE = yellow
 
 # Rabbit Holes
 
