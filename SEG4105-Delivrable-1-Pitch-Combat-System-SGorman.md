@@ -1,10 +1,7 @@
 Sébastien Gorman 300023785				          Team 14 – Dungeoneer Project
 
-***
-
 ### SEG4105 – Deliverable 1
 
-***
 
 # Introduction
 
@@ -13,15 +10,11 @@ The problem
 
 As a very quick reminder, our game is a turn-based roguelike made with the Unity Engine. In any roguelikes, it is a staple for the player to be able to fight back some kind of enemy to progress further in the game. We have made some good progress so far, but our combat system is still lacking some key features that are mandatory for the game to be playable. We already have enemies with sprites and health bars, and we even have some AI logic that tells them to move towards the player, but our combat system makes them seem more like pawns in a game of chess than an actual challenge for the player to figure out a clever way to beat. We also have a semi-working card system, but it is not linked to any combat yet and it needs to be expanded. We definitely need to find better ways to expand on our combat system to include more ways to attack and defend against enemies. This is a core aspect of the selling point of our game, and will be required to force our players to find new innovative ways to improve at our game. It is also necessary for players to even want to get better at the game to begin with. This is a major point that will allow our game to be replayable without feeling repetitive and boring.
 
-***
-
 # The appetite
 
 The appetite part of my pitch is strongly linked with the urgency and importance of the problem mentioned above. I already went into it a little bit during the definition of the problem, but expanding our combat system is a major part of what will make our game fun for the players. It should be one of our big selling points. 
 
 In the point of view of us as developer, this task should be very fun to work on, as it involves a lot of creativity and diversity. However, I understand that just saying “expand the combat system” can sound like a very daunting task that could be endless, but this is why I have come up with two small batch projects that should each require about 1-2 week of work that will give us an excellent starting point of achieving this goal of making our combat system fun and intriguing. I want to make it very clear that my goal here is to give us a good starting point of which we will be able to expand even further in the future once our game is playable. I will revisit this subject in the rabbit holes.
-
-***
 
 # Solution
 
@@ -70,15 +63,11 @@ ENEMY PATH (Circle is melee attack from enemy)
 
 GOOD TIME TO ARMOR UP BEFORE TAKING DAMAGE
 
-***
-
 # Rabbit Holes
 
 One of the things that I think should be ruled out as out of scope for this 3 to 4-week cycle is any expansion to the three basic characteristics of attack cards. Inherently, attack cards are the only ones that can directly interact with enemies. Therefore, it is easy to come up with new cool ideas of how we can diversify the ways that the player can fight off enemies and add complexity and original ways to do so. A few examples that come up to my mind are damage over time, like burns or poisons, spells that would travel over multiple turns, spells that can be casted at different ranges depending on the player’s choice, like throwing a knife either 1 to 6 squares away, or spells that don’t follow a radius but a specific shape like a horizontal line. These ideas should all be kept and talked about during our design meetings but are not required for our combat system to be functional and complete enough for a launch. Also, I think that it would be very valuable to wait for player feedback and suggestions before possibly ending up with a system that is too complex and cluttered and would require too much work to revise, or even retract certain mechanics due to player frustration (which is exactly what we want to avoid by using the Shape Up process). This whole idea can also apply to the shielding cards for now.
 
 Another big rabbit hole would be to try to add new weapons to our equipables items that would change the way that the melee attack system works. Think of halberds that would extend your range of attack, or maybe a spiky-chained ball that would attack all enemies in every direction. This would add a lot of work and should be kept for after the work of this pitch is completed. Also, it involves work on the equipment system which is not ready to accommodate this kind of modification.
-
-***
 
 # No Go(s)
 
