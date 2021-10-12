@@ -1,4 +1,6 @@
-Sébastien Gorman 300023785				          Team 14 – Dungeoneer Project
+Sébastien Gorman 300023785
+
+Team 14 – Dungeoneer Project
 
 ### SEG4105 – Deliverable 1
 
