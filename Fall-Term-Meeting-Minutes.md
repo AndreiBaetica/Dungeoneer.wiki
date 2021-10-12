@@ -1,4 +1,15 @@
-# Sept 10 2021 Andrei, Ross, Seb, Carlos
+# Oct 6 2021 Andrei, Ross, Seb, Carlos
+
+* Closing sprint 13 : https://github.com/AndreiBaetica/Dungeoneer/projects/18
+
+* Populating and Assigning Issues to members for sprint 14 : https://github.com/AndreiBaetica/Dungeoneer/projects/21
+
+* The goal this sprint is to get us closer to a demo release, which means having at least a vertical slice of the game playable.
+
+
+***
+
+# Sept 22 2021 Andrei, Ross, Seb, Carlos
 
 * Merged [#134](https://github.com/AndreiBaetica/Dungeoneer/issues/134) Save/Load functionality issue
 
