@@ -2,6 +2,12 @@
 
 * Closing sprint 13 : https://github.com/AndreiBaetica/Dungeoneer/projects/18
 
+* This past sprint we focused a lot on our project structure and testing.
+
+* * We've completed the issue to decouple game logic from individual scenes: https://github.com/AndreiBaetica/Dungeoneer/issues/149
+
+*  *Have beefed up our test suit and CI with more unit tests that cover more edge cases: https://github.com/AndreiBaetica/Dungeoneer/issues/152
+
 * Populating and Assigning Issues to members for sprint 14 : https://github.com/AndreiBaetica/Dungeoneer/projects/21
 
 * The goal this sprint is to get us closer to a demo release, which means having at least a vertical slice of the game playable.
