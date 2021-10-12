@@ -10,7 +10,7 @@
 
 * Populating and Assigning Issues to members for sprint 14 : https://github.com/AndreiBaetica/Dungeoneer/projects/21
 
-* The goal this sprint is to get us closer to a demo release, which means having at least a vertical slice of the game playable.
+  * The goal this sprint is to get us closer to a demo release, which means having at least a vertical slice of the game playable.
 
 
 ***
