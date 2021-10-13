@@ -1,4 +1,4 @@
-Pitch 1 - Inventory System: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105---Deliverable-1-Pitch:-Inventory-System---Ross-Baumgartner
+Pitch 1 - Ross Baumgartner -Inventory System: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105---Deliverable-1-Pitch:-Inventory-System---Ross-Baumgartner
 
 Pitch 2 - Loot System: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG-4105-Deliverable-1,-Loot-System-Pitch,-Andrei-Baetica-8755885
 
