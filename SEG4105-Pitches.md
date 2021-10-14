@@ -5,3 +5,6 @@ Pitch 2 - Andrei Baetica - Loot System: https://github.com/AndreiBaetica/Dungeon
 Pitch 3 - Carlos Hernandez - Merchant System
 
 Pitch 4 - Sébastien Gorman - Combat System: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Deliverable-1-Pitch-Combat-System-Sebastien-Gorman
+
+The Bet:
+https://github.com/AndreiBaetica/Dungeoneer/wiki/The-Bet
