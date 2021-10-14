@@ -2,6 +2,8 @@
 
 SEG4105 Pitches Presentation
 
+Full DOC: https://docs.google.com/document/d/15a56Uzzn49L0-Lqt2aSkycQOqDPTtTZC4zDw3qctSYI/edit#
+
 Q and A
 
 Ross Presents Pitch 1:
