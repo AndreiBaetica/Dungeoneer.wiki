@@ -68,7 +68,7 @@ We plan to expand our CI with unit testing now that we have our CI pipeline and 
 
 ### SEG4105
 
-Deliverable 1 - Pitches: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Pitches
+Project - Pitches: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Pitches
 
 ***
 Additional Wiki pages can be found on the sidebar to the right
