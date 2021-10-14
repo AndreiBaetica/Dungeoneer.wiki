@@ -2,44 +2,6 @@
 
 SEG4105 Pitches Presentation
 
-Pitch 1 Inventory System
-
-The Current inventory system is functional enough for the demo, so this is not entirely needed. Also, it could involve having to rewrite some old code which we would rather prioritize adding what we are still missing in the project for our first launch in 1 month.
-The appetite is correct for the workload, small batch
-The solution is attractive
-Entices and keeps users engaged in the game
-Might require a little bit of reworking existing code
-This is not quite the right time as there are other better features we will need to work on to have a demo ready by the end of the semester.
-The right people are currently unavailable for this work, as we will need all hands on deck for pitches 2 and 4.
-
-
-Pitch 2: Loot System
-
-The problem will add more content and incentive to our game
-Adding lootable cards will positively contribute to the gameplay loop
-The appetite makes sense, this is worth spending 3 weeks on, small batch
-The solution is attractive and works with our current architecture and plan
-Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
-Our group members/developers are available for this.
-
-Pitch 3: N/A
-
-Pitch 4: Combat System
-
-Problem is important and core to our product
-The current system is too barebones to have in the final version
-This will fulfill our requirements and allow us to surpass our MVP
-Appetite makes sense, small batch works best for us and for this problem
-We do not have the time to devote 6 weeks to this sole issue, but it is definitely worth 3 weeks
-Solution is simple but effective and will add more than enough to appease users
-Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
-Our group members/developers are available for this.
-
-
-
-=====
-
-
 Q and A
 
 Ross Presents Pitch 1:
