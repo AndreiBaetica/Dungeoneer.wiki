@@ -1,3 +1,10 @@
+# Oct 14 2021 Andrei, Ross, Seb, Carlos
+
+SEG4105 Pitches Presentation
+
+
+***
+
 # Oct 6 2021 Andrei, Ross, Seb, Carlos
 
 * Closing sprint 13 : https://github.com/AndreiBaetica/Dungeoneer/projects/18
