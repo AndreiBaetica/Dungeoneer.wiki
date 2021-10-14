@@ -52,7 +52,7 @@ Asked the questions at the top of the doc, see above for summary.
 
 
 
-.=====
+=====
 
 Winning Pitch
 
