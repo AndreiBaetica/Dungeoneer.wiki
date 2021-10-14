@@ -2,6 +2,99 @@
 
 SEG4105 Pitches Presentation
 
+Pitch 1 Inventory System
+
+The Current inventory system is functional enough for the demo, so this is not entirely needed. Also, it could involve having to rewrite some old code which we would rather prioritize adding what we are still missing in the project for our first launch in 1 month.
+The appetite is correct for the workload, small batch
+The solution is attractive
+Entices and keeps users engaged in the game
+Might require a little bit of reworking existing code
+This is not quite the right time as there are other better features we will need to work on to have a demo ready by the end of the semester.
+The right people are currently unavailable for this work, as we will need all hands on deck for pitches 2 and 4.
+
+
+Pitch 2: Loot System
+
+The problem will add more content and incentive to our game
+Adding lootable cards will positively contribute to the gameplay loop
+The appetite makes sense, this is worth spending 3 weeks on, small batch
+The solution is attractive and works with our current architecture and plan
+Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
+Our group members/developers are available for this.
+
+Pitch 3: N/A
+
+Pitch 4: Combat System
+
+Problem is important and core to our product
+The current system is too barebones to have in the final version
+This will fulfill our requirements and allow us to surpass our MVP
+Appetite makes sense, small batch works best for us and for this problem
+We do not have the time to devote 6 weeks to this sole issue, but it is definitely worth 3 weeks
+Solution is simple but effective and will add more than enough to appease users
+Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
+Our group members/developers are available for this.
+
+
+
+=====
+
+
+Q and A
+
+Ross Presents Pitch 1:
+
+Question:
+Will the player be able to expand their inventory size midway through the game?
+
+Answer:
+No, that is out of scope for this problem at the time.
+
+Question:
+Will the player be able to Rotate items in the inventory
+
+Answer: 
+No, it will be easier to manage the inventory management difficulty if we keep the items static.
+
+
+Question: Would we need to add more items to our collection before working on this?
+Answer: Yes, and that would involve more dev time to make sure that those items are usable, which would extend the time needed to finish this pitch.
+
+
+Andrei Presents Pitch 2:
+
+Question:
+Will we also be able to loot potions as well as cards?
+
+Answer:
+Yes, potions will be easy to add to the loot pool
+
+Question: Will adding more lootable cards be included in this workload?
+
+Answer:
+Yes, we will include adding additional cards in our DOD
+
+
+Question:
+Will the player be able to discard the looted cards they pick up?
+
+Answer:
+Yes after the player has added a certain amount of cards to their deck they will be able to discard cards
+
+Seb presents Pitch 4:
+
+Question: would it be better to have armour just work as additional health that ticks down over time?
+Answer: No, it’d be too easy to abuse. A damage reduction buff on the other hand promotes planning your route ahead of time and is more flexible for unique tactical opportunities.
+
+Asked the questions at the top of the doc, see above for summary.
+
+
+
+.=====
+
+Winning Pitch
+
+Pitch 2 and 4 are our winners, we will use small batches and dedicate half of the time to each
 
 
 ***
