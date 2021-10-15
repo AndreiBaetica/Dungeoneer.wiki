@@ -22,6 +22,7 @@ No, it will be easier to manage the inventory management difficulty if we keep t
 
 
 Question: Would we need to add more items to our collection before working on this?
+
 Answer: Yes, and that would involve more dev time to make sure that those items are usable, which would extend the time needed to finish this pitch.
 
 
