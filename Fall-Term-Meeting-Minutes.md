@@ -4,7 +4,7 @@ SEG4105 Kick Off
 
 Pitches were reviewed again and refined.
 
-Github Projects for selected picthes:
+Github Projects for selected pitches:
 
 Loot System:
 https://github.com/AndreiBaetica/Dungeoneer/projects/22
