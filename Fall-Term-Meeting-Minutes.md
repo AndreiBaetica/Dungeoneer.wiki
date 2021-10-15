@@ -2,6 +2,16 @@
 
 SEG4105 Kick Off
 
+Pitches were reviewed again and refined.
+
+Github Projects for selected picthes:
+
+Loot System:
+https://github.com/AndreiBaetica/Dungeoneer/projects/22
+
+Combat System: 
+https://github.com/AndreiBaetica/Dungeoneer/projects/20
+
 ***
 
 
