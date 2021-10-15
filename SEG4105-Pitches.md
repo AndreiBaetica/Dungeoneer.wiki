@@ -8,3 +8,6 @@ Pitch 4 - Sébastien Gorman - Combat System: https://github.com/AndreiBaetica/Du
 
 The Bet:
 https://github.com/AndreiBaetica/Dungeoneer/wiki/The-Bet
+
+The Kick off:
+(copied from meeting minutes)
