@@ -48,10 +48,8 @@ Yes after the player has added a certain amount of cards to their deck they will
 Seb presents Pitch 4:
 
 Question: would it be better to have armour just work as additional health that ticks down over time?
+
 Answer: No, it’d be too easy to abuse. A damage reduction buff on the other hand promotes planning your route ahead of time and is more flexible for unique tactical opportunities.
-
-Asked the questions at the top of the doc, see above for summary.
-
 
 
 =====
