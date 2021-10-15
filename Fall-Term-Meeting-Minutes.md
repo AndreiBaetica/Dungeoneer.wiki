@@ -6,11 +6,11 @@ Pitches were reviewed again and refined.
 
 Github Projects for selected pitches:
 
-Loot System:
-https://github.com/AndreiBaetica/Dungeoneer/projects/22
-
 Combat System: 
 https://github.com/AndreiBaetica/Dungeoneer/projects/20
+
+Loot System:
+https://github.com/AndreiBaetica/Dungeoneer/projects/22
 
 ***
 
