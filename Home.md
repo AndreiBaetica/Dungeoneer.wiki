@@ -62,7 +62,6 @@ Otherwise you can view and build the project in Unity yourself:
 We are using Github Actions for CI.
 
 Build Actions are used for PRs and will create executables as Artifacts.
-We plan to expand our CI with unit testing now that we have our CI pipeline and our project is getting to point where we have a base and are starting to have testable scripts
 
 ***
 
