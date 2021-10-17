@@ -9,3 +9,5 @@ Q - Basic Attack
 Mouse - Navigate Inventory, click on the bag to open the inventory
 
 P - Toggle Grid Visual
+
+B - Open bag
