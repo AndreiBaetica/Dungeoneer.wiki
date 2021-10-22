@@ -1,3 +1,9 @@
+# Oct 22 2021 Andrei, Ross
+
+- Refined some tickets for the loot system subproject
+- Created weekly hill charts for the combat and loot system subprojects
+
+
 # Oct 15 2021 Andrei, Ross, Seb, Carlos
 
 SEG4105 Kick Off
