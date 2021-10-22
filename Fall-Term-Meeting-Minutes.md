@@ -6,6 +6,8 @@
 Combat System Pitch:
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901175108813602826/unknown.png?width=810&height=195)
 
+![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901178678887718922/unknown.png?width=810&height=194)
+
 
 # Oct 15 2021 Andrei, Ross, Seb, Carlos
 
