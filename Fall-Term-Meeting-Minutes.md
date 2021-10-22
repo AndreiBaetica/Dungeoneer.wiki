@@ -3,11 +3,14 @@
 - Refined some tickets for the loot system subproject
 - Created weekly hill charts for the combat and loot system subprojects
 
-Combat System:
+Progress
+
+
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901175108813602826/unknown.png?width=810&height=195)
 
 
-Loot System:
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901178678887718922/unknown.png?width=810&height=194)
 
 
