@@ -1,3 +1,12 @@
+# Oct 28 2021 Andrei, Ross, Seb, Carlos
+
+- Discussed Development of shaders for sprites, and for visibility
+- Work on loot system and enemy spawning is going smoothly, pr for rooms will be ready for friday
+- combat system discussion between first and third person combat: settled on keeping third person
+
+
+***
+
 # Oct 22 2021 Andrei, Ross
 
 - Refined some tickets for the loot system subproject
