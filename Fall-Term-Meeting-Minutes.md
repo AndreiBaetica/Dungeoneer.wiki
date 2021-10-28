@@ -1,8 +1,16 @@
 # Oct 28 2021 Andrei, Ross, Seb, Carlos
 
 - Discussed Development of shaders for sprites, and for visibility
+  - Ross will look into wall shader
 - Work on loot system and enemy spawning is going smoothly, pr for rooms will be ready for friday
 - combat system discussion between first and third person combat: settled on keeping third person
+  - Carlos will work on sheilding card
+
+demo critical list
+- shader for fading walls
+- hdrp shader for sprites
+- spawn system
+- card system (some working cards)
 
 
 ***
