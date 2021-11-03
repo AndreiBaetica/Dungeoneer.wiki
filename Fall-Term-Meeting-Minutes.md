@@ -1,3 +1,11 @@
+# Nov 3 2021 Andrei, Ross, Seb, Carlos
+
+Sprint Retro:
+closed sprint 14
+created sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
+
+***
+
 # Oct 28 2021 Andrei, Ross, Seb, Carlos
 
 - Discussed Development of shaders for sprites, and for visibility
