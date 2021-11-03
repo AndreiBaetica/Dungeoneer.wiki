@@ -3,7 +3,7 @@
 Sprint Retro:
 
 - closed sprint 14
-- created sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
+- created and filled sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
 
 ***
 
