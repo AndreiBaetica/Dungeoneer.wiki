@@ -1,8 +1,9 @@
 # Nov 3 2021 Andrei, Ross, Seb, Carlos
 
 Sprint Retro:
-closed sprint 14
-created sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
+
+- closed sprint 14
+- created sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
 
 ***
 
