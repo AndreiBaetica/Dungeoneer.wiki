@@ -11,6 +11,10 @@ meeting notes:
 - the game will be over 1gb, we will need to contact itch.io to see if we can get a bigger upload size
 - library has been re-added to repo, this should now be cached by ci and speed up ci builds
 
+Progress:
+
+![<Image not loading>](https://cdn.discordapp.com/attachments/801615495794262056/905581958812303370/unknown.png)
+
 ***
 
 # Oct 29 2021 Andrei, Ross, Seb, Carlos
