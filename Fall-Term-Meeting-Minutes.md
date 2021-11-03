@@ -7,7 +7,7 @@ Sprint Retro:
 
 ***
 
-# Oct 28 2021 Andrei, Ross, Seb, Carlos
+# Oct 29 2021 Andrei, Ross, Seb, Carlos
 
 - Discussed Development of shaders for sprites, and for visibility
   - Ross will look into wall shader
