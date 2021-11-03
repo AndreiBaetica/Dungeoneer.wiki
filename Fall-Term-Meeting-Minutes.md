@@ -3,7 +3,13 @@
 Sprint Retro:
 
 - closed sprint 14
-- created and filled sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
+- created and planned sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
+
+meeting notes:
+
+- https://github.com/AndreiBaetica/Dungeoneer/pull/184 is having CI build issues, Andrei will look into it
+- the game will be over 1gb, we will need to contact itch.io to see if we can get a bigger upload size
+- library has been re-added to repo, this should now be cached by ci and speed up ci builds
 
 ***
 
