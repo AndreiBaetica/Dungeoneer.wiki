@@ -13,7 +13,10 @@ meeting notes:
 
 Progress:
 
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://cdn.discordapp.com/attachments/801615495794262056/905581958812303370/unknown.png)
+
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 
 ***
 
