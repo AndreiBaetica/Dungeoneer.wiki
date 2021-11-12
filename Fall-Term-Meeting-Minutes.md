@@ -1,5 +1,13 @@
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
 
+- PR for shielding bar is almost ready, function just needs to be called when card is clicked
+  - here is a screenshot with the new shielding bar (orange)
+  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908804876300087316/unknown.png?width=810&height=493)
+
+- Player loot inventory is ready, but has a bug where you are unable to click on potion to use it
+  - seb is looking into bug
+  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908805668943822888/unknown.png)
+
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908803852990558258/unknown.png?width=810&height=209)
 
