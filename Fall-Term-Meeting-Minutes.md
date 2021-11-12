@@ -111,13 +111,13 @@ Notes on pitches
 
 Pitch 1 Inventory System
 
-The Current inventory system is functional enough for the demo, so this is not entirely needed. Also, it could involve having to rewrite some old code which we would rather prioritize adding what we are still missing in the project for our first launch in 1 month.
-The appetite is correct for the workload, small batch
-The solution is attractive
-Entices and keeps users engaged in the game
-Might require a little bit of reworking existing code
-This is not quite the right time as there are other better features we will need to work on to have a demo ready by the end of the semester.
-The right people are currently unavailable for this work, as we will need all hands on deck for pitches 2 and 4.
+- The Current inventory system is functional enough for the demo, so this is not entirely needed. Also, it could involve having to rewrite some old code which we would rather prioritize adding what we are still missing in the project for our first launch in 1 month.
+- The appetite is correct for the workload, small batch
+- The solution is attractive
+  - Entices and keeps users engaged in the game
+  - Might require a little bit of reworking existing code
+- This is not quite the right time as there are other better features we will need to work on to have a demo ready by the end of the semester.
+- The right people are currently unavailable for this work, as we will need all hands on deck for pitches 2 and 4.
 
 
 Pitch 2: Loot System
