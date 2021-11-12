@@ -1,6 +1,6 @@
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
 
-![<Image not loading>](https://imgur.com/a/69MSRlh)
+![<Image not loading>](https://i.imgur.com/qjCO1PY.mp4)
 
 - PR for shielding bar is almost ready, function just needs to be called when card is clicked
   - here is a screenshot with the new shielding bar (orange)
