@@ -18,7 +18,12 @@ https://docs.google.com/presentation/d/19y_PF3HIyiZeKDmldo3RClJVSpQhNuzQCpmT4AXc
 
 Sprint Retro:
 
-- closed sprint 14
+- closed sprint 14: https://github.com/AndreiBaetica/Dungeoneer/projects/21
+  - here are some images of our randomly generated levels, rooms are now populated with assets and lighting
+  -![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908806459075215360/unknown.png?width=810&height=528)
+  -![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908806253994737664/unknown.png?width=810&height=520)
+  -![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908805986964365362/unknown.png?width=810&height=540)
+
 - created and planned sprint 15: https://github.com/AndreiBaetica/Dungeoneer/projects/23
 
 meeting notes:
