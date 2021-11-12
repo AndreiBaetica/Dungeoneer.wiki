@@ -1,5 +1,7 @@
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
 
+![<Image not loading>](https://gyazo.com/039ac71e95a12cd789257a9caf98cfa4)
+
 - PR for shielding bar is almost ready, function just needs to be called when card is clicked
   - here is a screenshot with the new shielding bar (orange)
   - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908804876300087316/unknown.png?width=810&height=493)
