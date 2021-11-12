@@ -41,12 +41,14 @@ Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 
 - Discussed Development of shaders for sprites, and for visibility
   - Ross will look into wall shader
+  - Andrei will take on the sprite shader after the loot configs are finished
 - Work on loot system and enemy spawning is going smoothly, pr for rooms will be ready for friday
 - Andrei has mocked up an expample of what the loot config might look like
 ![<Image not loading>](https://media.discordapp.net/attachments/789961804016386121/908801095302803486/unknown.png)
 
 - combat system discussion between first and third person combat: settled on keeping third person
-  - Carlos will work on sheilding card
+  - Carlos will work on sheilding card and healing card
+  - seb will work on attack card
 
 demo critical list
 - shader for fading walls
