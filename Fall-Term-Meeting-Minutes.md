@@ -101,7 +101,7 @@ https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ***
 
 
-# Oct 14 2021 Andrei, Ross, Seb, Carlos
+# Oct 14 2021 Andrei, Ross, Seb
 
 SEG4105 Pitches Presentation
 
@@ -122,25 +122,25 @@ Pitch 1 Inventory System
 
 Pitch 2: Loot System
 
-The problem will add more content and incentive to our game
-Adding lootable cards will positively contribute to the gameplay loop
-The appetite makes sense, this is worth spending 3 weeks on, small batch
-The solution is attractive and works with our current architecture and plan
-Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
-Our group members/developers are available for this.
+- The problem will add more content and incentive to our game
+  -Adding lootable cards will positively contribute to the gameplay loop
+- The appetite makes sense, this is worth spending 3 weeks on, small batch
+- The solution is attractive and works with our current architecture and plan
+- Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
+- Our group members/developers are available for this.
 
-Pitch 3: N/A
+Pitch 3: N/A - incomplete and no show
 
 Pitch 4: Combat System
 
-Problem is important and core to our product
-The current system is too barebones to have in the final version
-This will fulfill our requirements and allow us to surpass our MVP
-Appetite makes sense, small batch works best for us and for this problem
-We do not have the time to devote 6 weeks to this sole issue, but it is definitely worth 3 weeks
-Solution is simple but effective and will add more than enough to appease users
-Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
-Our group members/developers are available for this.
+- Problem is important and core to our product
+  - The current system is too barebones to have in the final version
+  - This will fulfill our requirements and allow us to surpass our MVP
+- Appetite makes sense, small batch works best for us and for this problem
+  - We do not have the time to devote 6 weeks to this sole issue, but it is definitely worth 3 weeks
+- Solution is simple but effective and will add more than enough to appease users
+- Since this is an important issue and we need a demo of the product by the end of the term, the time is right for us.
+- Our group members/developers are available for this.
 
 
 Q and A
