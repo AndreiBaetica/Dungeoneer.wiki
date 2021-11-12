@@ -1,3 +1,8 @@
+# Nov 12 2021 Andrei, Ross, Seb, Carlos
+
+
+***
+
 # Nov 5 2021 Andrei, Ross, Seb, Carlos
 
 Created Lessons learned presentation for Capstone Course
