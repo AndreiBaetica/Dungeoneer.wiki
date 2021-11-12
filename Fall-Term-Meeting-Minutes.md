@@ -1,6 +1,6 @@
 # Nov 5 2021 Andrei, Ross, Seb, Carlos
 
-Created Lessons learned presentation
+Created Lessons learned presentation for Capstone Course
 https://docs.google.com/presentation/d/19y_PF3HIyiZeKDmldo3RClJVSpQhNuzQCpmT4AXcyNo/edit#slide=id.gf83e0351d3_0_36
 
 ***
