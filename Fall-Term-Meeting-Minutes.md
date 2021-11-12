@@ -8,6 +8,9 @@
   - seb is looking into bug
   - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908805668943822888/unknown.png)
 
+- Here a currnt in-level screenshot (shielding bar has not yet been merged)
+  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908814608347836436/unknown.png?width=810&height=486)
+
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908803852990558258/unknown.png?width=810&height=209)
 
