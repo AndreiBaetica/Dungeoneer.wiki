@@ -68,6 +68,8 @@ demo critical list
 
 - Refined some tickets for the loot system subproject
 - Created weekly hill charts for the combat and loot system subprojects
+- Here is an image of the card UI progress, these will be templates for randomized cards
+  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908811072545390683/unknown.png)
 
 Progress
 
