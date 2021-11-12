@@ -1,6 +1,10 @@
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
 
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908803852990558258/unknown.png?width=810&height=209)
 
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908804338573529128/unknown.png?width=810&height=211)
 ***
 
 # Nov 5 2021 Andrei, Ross, Seb, Carlos
