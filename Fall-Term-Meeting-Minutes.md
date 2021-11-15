@@ -10,6 +10,17 @@ things to demo
  - mention that all software engineering core systems are done, and the road to full release would involve adding more non-programmng content (art, 
    animation, items, 3d models, etc.)
 
+things that need to get done:
+
+ - finish writing shaders (sprite and wall)
+ - clean up home scene
+ - scene transitions
+ - spawn points and loot tables
+ - clean up card attack script
+ - connect sheild and heal card scripts to game
+ - fix level generation failure bug/find workaround
+ - get itch.io 'butler' command line tools working to upload project to storefront
+
 ***
 
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
