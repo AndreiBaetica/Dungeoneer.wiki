@@ -3,11 +3,12 @@
 Discussed final demo:
 
 things to demo
-random generation / exploration
-combat
-looting
-home scene
-mention that all software engineering core systems are done, and the road to full release would involve adding more non-programmng content (art, animation, items, 3d models, etc.)
+ - random generation / exploration
+ - combat
+ - looting
+ - home scene
+ - mention that all software engineering core systems are done, and the road to full release would involve adding more non-programmng content (art, 
+   animation, items, 3d models, etc.)
 
 ***
 
