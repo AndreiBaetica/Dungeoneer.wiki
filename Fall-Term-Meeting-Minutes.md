@@ -21,6 +21,7 @@ things that need to get done:
  - replace placeholder sprites and text
  - fix level generation failure bug/find workaround
  - get itch.io 'butler' command line tools working to upload project to storefront
+  - https://itch.io/docs/butler/
 
 ***
 
