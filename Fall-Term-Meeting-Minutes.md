@@ -18,6 +18,7 @@ things that need to get done:
  - spawn points and loot tables
  - clean up card attack script
  - connect sheild and heal card scripts to game
+ - replace placeholder sprites and text
  - fix level generation failure bug/find workaround
  - get itch.io 'butler' command line tools working to upload project to storefront
 
