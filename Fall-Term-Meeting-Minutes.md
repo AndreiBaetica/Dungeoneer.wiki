@@ -1,3 +1,16 @@
+# Nov 15 2021 Andrei, Ross, Seb
+
+Discussed final demo:
+
+things to demo
+random generation / exploration
+combat
+looting
+home scene
+mention that all software engineering core systems are done, and the road to full release would involve adding more non-programmng content (art, animation, items, 3d models, etc.)
+
+***
+
 # Nov 12 2021 Andrei, Ross, Seb, Carlos
 
 - PR for shielding bar is almost ready, function just needs to be called when card is clicked
