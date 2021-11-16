@@ -1,5 +1,17 @@
 # Nov 15 2021 Andrei, Ross, Seb
 
+Progress:
+
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/910302992316633138/unknown.png?width=810&height=238)
+
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/910303375051071498/unknown.png?width=810&height=239)
+
+***
+
+# Nov 15 2021 Andrei, Ross, Seb
+
 Discussed final demo:
 
 things to demo
