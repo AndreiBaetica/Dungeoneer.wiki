@@ -1,6 +1,6 @@
 # Nov 15 2021 Andrei, Ross, Seb
 
-Progress:
+Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/910302992316633138/unknown.png?width=810&height=238)
@@ -84,7 +84,7 @@ meeting notes:
 - the game will be over 1gb, we will need to contact itch.io to see if we can get a bigger upload size
 - library has been re-added to repo, this should now be cached by ci and speed up ci builds
 
-Progress:
+Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://cdn.discordapp.com/attachments/801615495794262056/905581958812303370/unknown.png)
@@ -123,8 +123,7 @@ demo critical list
 - Here is an image of the card UI progress, these will be templates for randomized cards
   - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908811072545390683/unknown.png)
 
-Progress
-
+Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901175108813602826/unknown.png?width=810&height=195)
