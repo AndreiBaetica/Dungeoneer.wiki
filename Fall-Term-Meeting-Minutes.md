@@ -1,4 +1,4 @@
-# Nov 15 2021 Andrei, Ross, Seb
+# Nov 16 2021 Andrei, Ross, Seb, Carlos
 
 Progress on SEG4105 features:
 
