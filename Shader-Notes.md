@@ -19,7 +19,7 @@ This is the closest thing to what we need:
 
 https://github.com/alelievr/HDRP-Custom-Passes#see-through-effect
 
-we will need to upgrade our unity version for this though
+ - we will need to upgrade our unity version for this though
 
 This asset might be the easiest solution:
 
