@@ -15,4 +15,15 @@ https://forum.unity.com/threads/how-can-i-make-certain-meshes-be-rendered-throug
 
 https://github.com/alelievr/HDRP-Custom-Passes
 
+This is the closest thing to what we need:
+
 https://github.com/alelievr/HDRP-Custom-Passes#see-through-effect
+
+we will need to upgrade our unity version for this though
+
+This asset might be the easiest solution:
+
+https://forum.unity.com/threads/released-see-through-shader-make-your-playable-characters-visible-within-buildings-std-urp-hdrp.1182130/
+
+ - no need to upgrade
+ - works with hdrp
