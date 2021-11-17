@@ -14,3 +14,5 @@ For HDRP
 https://forum.unity.com/threads/how-can-i-make-certain-meshes-be-rendered-through-walls-in-hdrp.683962/
 
 https://github.com/alelievr/HDRP-Custom-Passes
+
+https://github.com/alelievr/HDRP-Custom-Passes#see-through-effect
