@@ -2,6 +2,16 @@
 
 Sprint RetroSpective and Planning with Simeon
 
+Progress on SEG4105 features:
+
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/911056890249752617/unknown.png?width=810&height=215)
+
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/911056367878553630/unknown.png?width=810&height=199)
+
+***
+
 # Nov 16 2021 Andrei, Ross, Seb, Carlos
 
 
