@@ -29,7 +29,8 @@ Sprint RetroSpective and Planning with Simeon
  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/911057647380336700/unknown.png?width=810&height=1015)
  - Higher up = higher priority
  - Simeon helped us decide what features are most important to finish and what priority they have to him as a stakeholder in delivering our product
-
+- Simeon has suggested, in order to more efficiently take on the sprint, to only assign ourselves to two tickets at a time each. The one in progress, and the very next one to be completed.
+- Tied with the new prioritization of the tickets, Simeon gave a solid plan of action ensuring we get done the crucial components in time.
 
 ## Progress on SEG4105 features:
 
@@ -42,6 +43,8 @@ Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ***
 
 # Nov 16 2021 Andrei, Ross, Seb, Carlos
+
+Due to our next sprint being unusually larger and our last, we decided to meet a day early to plan out the next one. Andrei, Carlos and Sebastian are on track to have all tickets complete by the next day. Ross' cut-out shader deemed to be a bigger task than anticipated, so Andrei elected to help complete it ASAP.
 
 
 Progress on SEG4105 features:
