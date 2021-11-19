@@ -1,6 +1,9 @@
-# Nov 16 2021 Andrei, Ross, Seb, Carlos, Simeon
+# Nov 17 2021 Andrei, Ross, Seb, Carlos, Simeon (stakeholder)
 
 Sprint RetroSpective and Planning with Simeon
+
+# Nov 16 2021 Andrei, Ross, Seb, Carlos
+
 
 Progress on SEG4105 features:
 
