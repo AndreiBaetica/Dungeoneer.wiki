@@ -3,18 +3,21 @@
 Sprint RetroSpective and Planning with Simeon
 
 ## Retro:
-  What things did you do that think were awesome and should keep doing?
+  - What things did you do that think were awesome and should keep doing?
      - Great work by Andrei on the spawning system, this will make testing gameplay in our generated levels much easier
      - Good planning and communication by the team to get help when needed and organizing when PRs can get reviewed and merged
           - Continue to communicate as a team, when stcuck, when work will be delayed, when work needs to be reviewed
-  What are things you think you should stop doing, and why?
+
+  - What are things you think you should stop doing, and why?
      - less waiting around for work, if someone is finished their work early they can pick up something else from the sprint or backlog
-  What new things would you like to try out?    
+
+  - What new things would you like to try out?    
      - we should locally build an executable before making PRs
           - avoids build errors in CI
           - members will have to downlaod build packages if they do not already have them
           - good testing practice as some errors are not caught at compilation, but are on build
-  What are things that are affecting your team but are outside your scope of control?
+
+  - What are things that are affecting your team but are outside your scope of control?
      - the rendering pipeline we are using (HDRP) is relatively new, and we are facing compatibilty errors with shaders we are trying to implement
           - little documentation and resources on the technology
           - incompatible with old standard practices
