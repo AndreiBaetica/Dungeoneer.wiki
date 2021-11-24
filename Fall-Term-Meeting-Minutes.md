@@ -1,3 +1,18 @@
+# Nov 24 2021 Andrei, Ross, Seb, Carlos, Simeon (stakeholder)
+
+Mid Sprint Meeting with stakeholder Simeon
+
+## Progress on SEG4105 features:
+
+Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913203988353138748/unknown.png?width=810&height=206)
+
+Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913204467594297354/unknown.png?width=810&height=206)
+
+
+***
+
 # Nov 17 2021 Andrei, Ross, Seb, Carlos, Simeon (stakeholder)
 
 Sprint RetroSpective and Planning with Simeon
