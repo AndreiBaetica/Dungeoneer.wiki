@@ -8,6 +8,7 @@ Martin has given feedback on how to balance the game:
  - The player needs to start with more HP, its too easy to die off the bat if they encounter more than one enemy
  - Mana is currently unbalanced and too easy to regain, there needs to be a cooldown on mana regeneration
  - An idea is that enemies dropping mana potions and HP potions as a reward for slaying them and this could help with balance and also reward the player
+ - He would like to see a minimap or map view if possible, as it is easy to get lost in the randomly generated levels
 
 
 ***
