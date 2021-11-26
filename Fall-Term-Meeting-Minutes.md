@@ -1,4 +1,18 @@
-# Nov 26 2021 Andrei, Ross, Seb, Carlos, Martin (stakeholder)
+# Nov 26 2021 SEG4105 Project Deliverable 3 Final Notes and Summary
+
+Today Marks the end of our 6 week Cycle, here we will summarize our work on our features/bets.
+
+Links:
+
+All meeting minutes, hill charts, etc are all on this wiki page with dates. We have met at least once a week, updating our hill charts at lesat once a week.
+
+ - Pitches: https://github.com/AndreiBaetica/Dungeoneer/wiki/Fall-Term-Meeting-Minutes#oct-14-2021-andrei-ross-seb
+
+ - Kick off: https://github.com/AndreiBaetica/Dungeoneer/wiki/Fall-Term-Meeting-Minutes#oct-15-2021-andrei-ross-seb-carlos
+
+***
+
+# Nov 26 2021 Andrei, Ross, Seb, Martin (stakeholder)
 
 Meeting with stakeholder Martin
 
