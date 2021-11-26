@@ -6,7 +6,7 @@ Today Marks the end of our 6 week Cycle, here we will summarize our work on our 
 
 Links:
 
-All meeting minutes, hill charts, etc are all on this wiki page with dates. We have met at least once a week, updating our hill charts at lesat once a week.
+All meeting minutes, hill charts, etc are all on this wiki page with dates. We have met at least once a week, updating our hill charts at least once a week.
 
  - Pitches: https://github.com/AndreiBaetica/Dungeoneer/wiki/Fall-Term-Meeting-Minutes#oct-14-2021-andrei-ross-seb
  - Pitches write ups: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Pitches
