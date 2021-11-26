@@ -2,14 +2,64 @@
 
 Today Marks the end of our 6 week Cycle, here we will summarize our work on our features/bets.
 
+<br>
+
 Links:
 
 All meeting minutes, hill charts, etc are all on this wiki page with dates. We have met at least once a week, updating our hill charts at lesat once a week.
 
  - Pitches: https://github.com/AndreiBaetica/Dungeoneer/wiki/Fall-Term-Meeting-Minutes#oct-14-2021-andrei-ross-seb
-
+ - Pitches write ups: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Pitches
  - Kick off: https://github.com/AndreiBaetica/Dungeoneer/wiki/Fall-Term-Meeting-Minutes#oct-15-2021-andrei-ross-seb-carlos
 
+
+<br>
+
+
+Today we have merged our final PR for our bets: https://github.com/AndreiBaetica/Dungeoneer/pull/215
+
+With this, all issue in our github projects for the bets are now closed and in the "done" section.
+
+<br>
+
+Combat System Bet Project : https://github.com/AndreiBaetica/Dungeoneer/projects/20
+
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913904412131467334/unknown.png?width=810&height=212)
+
+Loot System Bet Project : https://github.com/AndreiBaetica/Dungeoneer/projects/22
+
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913905118301261874/unknown.png?width=810&height=208)
+
+
+
+
+<br>
+
+With this our game's combat feature and looting feature are both complete
+
+Combat:
+
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913909538225266698/unknown.png?width=810&height=433)
+
+As per the pitch: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Deliverable-1-Pitch-Combat-System-Sebastien-Gorman
+ - The player can play cards from their deck
+     - healing
+     - attack
+     - sheilding
+ - once a card has been played, it gets shuffled back into the deck, and another card is sent to the players 'hand'
+ - enemies attack the player, can take damage and be slain
+
+<br>
+
+Looting: 
+
+![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913910154813132830/unknown.png?width=810&height=764)
+
+As per the pitch: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG-4105-Deliverable-1,-Loot-System-Pitch,-Andrei-Baetica-8755885
+
+From the pitch: ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913912233325633536/unknown.png)
+  - Fallen enemies are lootable and drop potions and cards that the player can use
+<br>
 ***
 
 # Nov 26 2021 Andrei, Ross, Seb, Martin (stakeholder)
@@ -257,6 +307,8 @@ https://github.com/AndreiBaetica/Dungeoneer/projects/22
 SEG4105 Pitches Presentation
 
 Full DOC: https://docs.google.com/document/d/15a56Uzzn49L0-Lqt2aSkycQOqDPTtTZC4zDw3qctSYI/edit#
+
+Pitches Writeups: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG4105-Pitches
 
 Notes on pitches
 
