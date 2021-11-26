@@ -2,6 +2,13 @@
 
 Mid Sprint Meeting with stakeholder Simeon
 
+The hole cutout shader has been implemented and we showed it off to Simeon:
+  - This shader lets the camera see through walls if they are obstructing the player's view
+  - Simeon was very pleased with how it turned out, as not being able to see the player at times was his biggest issue with the previous build
+  - ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913879909150113882/unknown.png?width=810&height=473)
+  
+
+
 ## Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
