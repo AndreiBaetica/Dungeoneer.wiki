@@ -60,6 +60,7 @@ As per the pitch: https://github.com/AndreiBaetica/Dungeoneer/wiki/SEG-4105-Deli
 From the pitch: ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913912233325633536/unknown.png)
   - Fallen enemies are lootable and drop potions and cards that the player can use
 <br>
+
 ***
 
 # Nov 26 2021 Andrei, Ross, Seb, Martin (stakeholder)
