@@ -27,12 +27,14 @@ Combat System Bet Project : https://github.com/AndreiBaetica/Dungeoneer/projects
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913904412131467334/unknown.png?width=810&height=212)
 Scope Map:
 
+
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945872205746186/Combat_Map_6.png)
 
 Loot System Bet Project : https://github.com/AndreiBaetica/Dungeoneer/projects/22
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913905118301261874/unknown.png?width=810&height=208)
 Scope Map:
+
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870486089768/Loot_Map_4.png)
 
