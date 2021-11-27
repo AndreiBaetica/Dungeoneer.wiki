@@ -105,12 +105,14 @@ Current Progress on Sprint:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913203988353138748/unknown.png?width=810&height=206)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945872000229376/Combat_Map_5.png)
 
 Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913204467594297354/unknown.png?width=810&height=206)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945872407093288/Loot_Map_3.png)
@@ -156,12 +158,14 @@ Sprint RetroSpective and Planning with Simeon
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/911056890249752617/unknown.png?width=810&height=215)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870981025852/Loot_Map_2.png)
 
 Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/911056367878553630/unknown.png?width=810&height=199)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945872608428064/Combat_Map_4.png)
@@ -177,12 +181,14 @@ Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/910302992316633138/unknown.png?width=810&height=238)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945871773741096/Combat_Map_3.png)
 
 Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/910303375051071498/unknown.png?width=810&height=239)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870981025852/Loot_Map_2.png)
@@ -233,12 +239,14 @@ Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908803852990558258/unknown.png?width=810&height=209)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945871773741096/Combat_Map_3.png)
 
 Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908804338573529128/unknown.png?width=810&height=211)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870981025852/Loot_Map_2.png)
@@ -319,6 +327,7 @@ Progress on SEG4105 features:
 
 Combat System: https://github.com/AndreiBaetica/Dungeoneer/projects/20
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901175108813602826/unknown.png?width=810&height=195)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945871585017856/Combat_Map_2.png)
@@ -326,6 +335,7 @@ Scope Map:
 
 Loot System: https://github.com/AndreiBaetica/Dungeoneer/projects/22
 ![<Image not loading>](https://media.discordapp.net/attachments/898328576653426691/901178678887718922/unknown.png?width=810&height=194)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870725160980/Loot_Map_1.png)
@@ -343,6 +353,7 @@ Combat System:
 https://github.com/AndreiBaetica/Dungeoneer/projects/20
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908807087214166067/unknown.png?width=810&height=193)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945871283019836/Combat_Map_1.png)
@@ -351,6 +362,7 @@ Loot System:
 https://github.com/AndreiBaetica/Dungeoneer/projects/22
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/908806923913166898/unknown.png?width=810&height=190)
+
 Scope Map:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913945870725160980/Loot_Map_1.png)
