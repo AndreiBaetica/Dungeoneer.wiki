@@ -99,7 +99,8 @@ Current Progress on Sprint:
 
 ![<Image not loading>](https://media.discordapp.net/attachments/801615495794262056/913913966122659890/unknown.png)
  - Sprint is going very well, much is getting done, everyone is giving their full effort for this last stretch!
-
+ - Andrei completed most bug-related tickets by this point in the sprint.
+ - Carlos had to clarify a detail about his ticket that was proving difficult to implement.
 
 ## Progress on SEG4105 features:
 
