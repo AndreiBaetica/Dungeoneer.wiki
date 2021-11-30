@@ -1,3 +1,20 @@
+# Nov 30 2021 Andrei, Ross, Seb, Carlos 
+
+Standup and Demo Planning
+
+Standup:
+
+ - Carlos' transition PR has been merged
+ - Seb will work off of Carlos' work to make next level transitions
+ - Andrei working on particle system 
+ - Ross working on store page and main menu
+
+Planning:
+
+ - Show off itch.io page and roadmap
+ - demo game
+
+
 # Nov 26 2021 SEG4105 Project Deliverable 3 Final Notes and Summary
 
 Today Marks the end of our 6 week Cycle, here we will summarize our work on our features/bets.
