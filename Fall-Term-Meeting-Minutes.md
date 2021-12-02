@@ -5,6 +5,9 @@ Final Meeting with Simeon before Demo
  - Presented Demo to Simeon
  - He is happy and gave us the go ahead to publish the game today
 
+Published Game to Itch.io:
+
+VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
 
 ***
 
