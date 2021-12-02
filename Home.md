@@ -1,5 +1,7 @@
 # Welcome to the Dungeoneer wiki!
 
+VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
+
 [Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
 
 Dungeoneer is a 3D [rogue-like](https://en.wikipedia.org/wiki/Roguelike) turn-based dungeon crawler that challenges the player to reach
