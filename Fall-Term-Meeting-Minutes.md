@@ -1,3 +1,13 @@
+# Dec 1 2021 Andrei, Ross, Seb, Carlos, Simeon (Stakeholder)
+
+Final Meeting with Simeon before Demo
+
+ - Presented Demo to Simeon
+ - He is happy and gave us the go ahead to publish the game today
+
+
+***
+
 # Nov 30 2021 Andrei, Ross, Seb, Carlos 
 
 Standup and Demo Planning
