@@ -7,7 +7,7 @@ Final Meeting with Simeon before Demo
 
 Published Game to Itch.io:
 
-VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
+https://dungeoneerproject.itch.io/dungeoneer-project
 
 ***
 
