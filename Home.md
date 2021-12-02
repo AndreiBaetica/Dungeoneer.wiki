@@ -1,4 +1,4 @@
-## VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
+###  VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
 
 # Welcome to the Dungeoneer wiki!
 
