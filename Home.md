@@ -1,6 +1,6 @@
-# Welcome to the Dungeoneer wiki!
+## VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
 
-VISIT OUR STORE PAGE ON ITCH: https://dungeoneerproject.itch.io/dungeoneer-project
+# Welcome to the Dungeoneer wiki!
 
 [Project Initial Overview](https://github.com/AndreiBaetica/Dungeoneer/wiki/Project-Initial-Overview)
 
