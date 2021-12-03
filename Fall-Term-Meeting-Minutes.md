@@ -7,6 +7,7 @@ For Continued support we have 1 feature from our roadmap, 1 customer feature req
  - Andrei will work on the roadmap feature to add in a map view
  - Ross will add in the player request to add numbers to the health and mana bar
  - Seb will work on the bug found by players that duplicates potions
+ - Carlos will finish up the gold (player currency) feature that did not make it in the demo
 
 This will be the final sprint of the year
 
