@@ -45,6 +45,10 @@ Meeting Minutes are kept in the wiki page:
 
 ### Running the Project
 
+You can download our game demo from Itch: 
+
+https://dungeoneerproject.itch.io/dungeoneer-project
+
 If you would like to run a demo of the project please look at our github releases for an executable: 
 
 [releases](https://github.com/AndreiBaetica/Dungeoneer/releases)
