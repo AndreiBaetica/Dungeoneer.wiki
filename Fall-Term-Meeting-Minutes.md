@@ -2,7 +2,20 @@
 
 After Demo presentation meeting
 
-For Continued support we have 1 feature from our roadmap, 1 customer feature request, and one bug found by players.
+### We have released 2 days ago on itch.io:https://dungeoneerproject.itch.io/dungeoneer-project
+
+Here are some interesting stats:
+
+The page has gotten 165 views
+
+The game has gotten 36 downloads
+  - 33 windows version download
+  - 3 Mac version 
+
+We have gotten 4 comments so far on the page
+
+
+### For Continued support we have 1 feature from our roadmap, 1 customer feature request, and one bug found by players.
 
  - Andrei will work on the roadmap feature to add in a map view
  - Ross will add in the player request to add numbers to the health and mana bar
