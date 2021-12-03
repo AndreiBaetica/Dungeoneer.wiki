@@ -1,3 +1,20 @@
+# Dec 3 2021 Andrei, Ross, Seb
+
+After Demo presentation meeting
+
+For Continued support we have 1 feature from our roadmap, 1 customer feature request, and one bug found by players.
+
+ - Andrei will work on the roadmap feature to add in a map view
+ - Ross will add in the player request to add numbers to the health and mana bar
+ - Seb will work on the bug found by players that duplicates potions
+
+This will be the final sprint of the year
+
+https://github.com/AndreiBaetica/Dungeoneer/projects/25
+
+
+***
+
 # Dec 1 2021 Andrei, Ross, Seb, Carlos, Simeon (Stakeholder)
 
 Final Meeting with Simeon before Demo
